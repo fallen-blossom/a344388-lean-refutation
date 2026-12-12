@@ -1,0 +1,11 @@
+import FXCrop
+import FYJComplete
+import FGHEnd9
+set_option maxRecDepth 60000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 20000
+namespace A344388.FineRun
+def convLit313:CutValues:=⟨0x12ef451816df3d58d02f742642570dd3cd000000000000000012f6a1c58e07bf4d8f3c51feff4dff8997,0x12ef451816df41f58b15b7aeb809f34c72000000000000000012f6a1c58e07c3ea6958649f5c44c05822,0x0,0x4732882df2156e79c4144000000000000000000000000000004733639fb492681e25960,⟨4704236682915606795,4704236682915616939⟩⟩
+theorem convOk313:sliceC 313 (assess allFYJActual 313 numH0 numH1)=convLit313:=by decide +kernel
+#print axioms convOk313
+end A344388.FineRun

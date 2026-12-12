@@ -1,0 +1,131 @@
+'A344388Det.deterministic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388Bellman.column_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388Bellman.no_larger_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.SmallAngle.reference_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.SmallAngle.shifted_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.SmallAngle.small_angle_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.SmallAngle.small_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.SmallAngle.compare_exp_neg32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.SmallAngle.extend_exp_neg32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.SmallAngle.extend_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.SmallAngle.transfer_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.entry_bound_of_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.disjoint_of_gaussian_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.slope_ne_zero_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.unique_arctan_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.sum_binMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.integral_binned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.angle_round_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.disjoint_of_eventual_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.transition_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.integral_of_selectedBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.rescale_norm_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.rescale_both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.log_norm_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.logAmp_log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.midpoint_lower_upper_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.midpoint_lower_upper_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.logAmp_selected_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.mesh_coefficient_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.mesh_logAmp_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompleteModular.lean:1375:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.S_oeis_a344388.mesh_tan_absolute_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.mesh_log_ratio_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.integrable_log_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.mesh_log_ratio_integral_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.amplification_uniform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompleteModular.lean:1618:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'OMA.S_oeis_a344388.amplificationTrue_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.transition_mesh_uniform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.disjoint_of_continuous_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.logAmp_cot_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.logAmp_tan_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.gaussianResidual_cot_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.logAmp_neg_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.gaussianResidual_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.gaussianResidual_tan_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompleteModular.lean:1998:6: warning: Unused tactic linter: `funext` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.S_oeis_a344388.normal_density_fold_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.gaussianResidual_tan_chart_folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.gaussianResidual_high_log_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.gaussianResidual_low_log_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.disjoint_of_chart_residual_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompleteModular.lean:2281:4: warning: This simp argument is unused:
+  one_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [A344388.SmallAngle.D, A344388.SmallAngle.q, A344388.SmallAngle.phi, A344388.SmallAngle.A,
+    ProbabilityTheory.gaussianPDFReal, NNReal.coe_one, mul_one, div_eq_inv_mul, sub_neg_eq_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.S_oeis_a344388.tiny_chart_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.tiny_witness_of_node_and_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.SmallAngle.transfer_bound_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.disjoint_of_explicit_chart_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompleteModular.lean:2390:27: warning: Unused tactic linter: `change (1 + z ^ 2 : ℝ) ≠ 0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'_private.CompleteModular.0.OMA.S_oeis_a344388.highK_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.CompleteModular.0.OMA.S_oeis_a344388.gaussian_abs_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.CompleteModular.0.OMA.S_oeis_a344388.high_int_to_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_oeis_a344388.high_extend_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.high_extend_finest_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.refute_from_native_high_and_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompleteModular.lean:2723:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CompleteModular.lean:2829:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'A344388.HighMoment.baseV_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.baseL_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.GaussMoment.mom_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.Finite.enc_iv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.Finite.enc_il' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.Finite.enc_bv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.Finite.enc_bl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.Finite.gm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompleteModular.lean:3173:14: warning: `Polynomial.eval_finset_sum` has been deprecated: Use `Polynomial.eval_finsetSum` instead
+CompleteModular.lean:3180:10: warning: `Polynomial.eval_finset_sum` has been deprecated: Use `Polynomial.eval_finsetSum` instead
+'A344388.MomentBernstein.upper_of_bernstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.bern_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.Finite.vDone' depends on axioms: [propext, Quot.sound]
+'A344388.HighMoment.Finite.bDone' depends on axioms: [propext, Quot.sound]
+'A344388.HighMoment.Finite.checked' depends on axioms: [propext, Quot.sound]
+'A344388.HighMoment.Rep.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.poly_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.Rep.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.continuous_highK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.global_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.baseline_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompleteModular.lean:5671:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'A344388.HighMoment.log_one_add_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.centerCheb_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.centerCheb_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.centerCheb_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.expandLogQuad_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.centerV_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.centerL_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompleteModular.lean:6103:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'A344388.HighMoment.gaussian_error_48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.gaussian_transfer_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.gaussian_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.highK_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.high_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.high_chart_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.high_chart_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A344388.HighMoment.high_chart_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a344388.low_bound_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]

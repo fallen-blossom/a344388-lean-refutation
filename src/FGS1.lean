@@ -1,0 +1,729 @@
+import FXCoglue
+import FGAS1000
+import FGAS1001
+import FGAS1002
+import FGAS1003
+import FGAS1004
+import FGAS1005
+import FGAS1006
+import FGAS1007
+import FGAS1008
+import FGAS1009
+import FGAS1010
+import FGAS1011
+import FGAS1012
+import FGAS1013
+import FGAS1014
+import FGAS1015
+import FGAS1016
+import FGAS1017
+import FGAS1018
+import FGAS1019
+import FGAS1020
+import FGAS1021
+import FGAS1022
+import FGAS1023
+import FGAS1024
+import FGAS1025
+import FGAS1026
+import FGAS1027
+import FGAS1028
+import FGAS1029
+import FGAS1030
+import FGAS1031
+import FGAS1032
+import FGAS1033
+import FGAS1034
+import FGAS1035
+import FGAS1036
+import FGAS1037
+import FGAS1038
+import FGAS1039
+import FGAS1040
+import FGAS1041
+import FGAS1042
+set_option maxRecDepth 15000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 30000
+namespace A344388.FineRun
+def af1r0q0a834n192:Nat:=af1r0q0a834n96+(af1r0q0a930n96<<<0)
+theorem af1r0q0a834n192OK:bitSeg 0 allFYJActual 1 0 834 192=af1r0q0a834n192:=joinAP 0 allFYJActual 1 0 834 96 96 af1r0q0a834n96 af1r0q0a930n96 af1r0q0a834n96OK af1r0q0a930n96OK
+def af1r0q0a1122n192:Nat:=af1r0q0a1122n96+(af1r0q0a1218n96<<<0)
+theorem af1r0q0a1122n192OK:bitSeg 0 allFYJActual 1 0 1122 192=af1r0q0a1122n192:=joinAP 0 allFYJActual 1 0 1122 96 96 af1r0q0a1122n96 af1r0q0a1218n96 af1r0q0a1122n96OK af1r0q0a1218n96OK
+def af1r0q0a1026n288:Nat:=af1r0q0a1026n96+(af1r0q0a1122n192<<<0)
+theorem af1r0q0a1026n288OK:bitSeg 0 allFYJActual 1 0 1026 288=af1r0q0a1026n288:=joinAP 0 allFYJActual 1 0 1026 96 192 af1r0q0a1026n96 af1r0q0a1122n192 af1r0q0a1026n96OK af1r0q0a1122n192OK
+def af1r0q0a834n480:Nat:=af1r0q0a834n192+(af1r0q0a1026n288<<<0)
+theorem af1r0q0a834n480OK:bitSeg 0 allFYJActual 1 0 834 480=af1r0q0a834n480:=joinAP 0 allFYJActual 1 0 834 192 288 af1r0q0a834n192 af1r0q0a1026n288 af1r0q0a834n192OK af1r0q0a1026n288OK
+def af1r0q0a1314n192:Nat:=af1r0q0a1314n96+(af1r0q0a1410n96<<<0)
+theorem af1r0q0a1314n192OK:bitSeg 0 allFYJActual 1 0 1314 192=af1r0q0a1314n192:=joinAP 0 allFYJActual 1 0 1314 96 96 af1r0q0a1314n96 af1r0q0a1410n96 af1r0q0a1314n96OK af1r0q0a1410n96OK
+def af1r0q0a1602n192:Nat:=af1r0q0a1602n96+(af1r0q0a1698n96<<<0)
+theorem af1r0q0a1602n192OK:bitSeg 0 allFYJActual 1 0 1602 192=af1r0q0a1602n192:=joinAP 0 allFYJActual 1 0 1602 96 96 af1r0q0a1602n96 af1r0q0a1698n96 af1r0q0a1602n96OK af1r0q0a1698n96OK
+def af1r0q0a1506n288:Nat:=af1r0q0a1506n96+(af1r0q0a1602n192<<<0)
+theorem af1r0q0a1506n288OK:bitSeg 0 allFYJActual 1 0 1506 288=af1r0q0a1506n288:=joinAP 0 allFYJActual 1 0 1506 96 192 af1r0q0a1506n96 af1r0q0a1602n192 af1r0q0a1506n96OK af1r0q0a1602n192OK
+def af1r0q0a1314n480:Nat:=af1r0q0a1314n192+(af1r0q0a1506n288<<<0)
+theorem af1r0q0a1314n480OK:bitSeg 0 allFYJActual 1 0 1314 480=af1r0q0a1314n480:=joinAP 0 allFYJActual 1 0 1314 192 288 af1r0q0a1314n192 af1r0q0a1506n288 af1r0q0a1314n192OK af1r0q0a1506n288OK
+def af1r0q0a834n960:Nat:=af1r0q0a834n480+(af1r0q0a1314n480<<<0)
+theorem af1r0q0a834n960OK:bitSeg 0 allFYJActual 1 0 834 960=af1r0q0a834n960:=joinAP 0 allFYJActual 1 0 834 480 480 af1r0q0a834n480 af1r0q0a1314n480 af1r0q0a834n480OK af1r0q0a1314n480OK
+def af1r0q0a1794n192:Nat:=af1r0q0a1794n96+(af1r0q0a1890n96<<<0)
+theorem af1r0q0a1794n192OK:bitSeg 0 allFYJActual 1 0 1794 192=af1r0q0a1794n192:=joinAP 0 allFYJActual 1 0 1794 96 96 af1r0q0a1794n96 af1r0q0a1890n96 af1r0q0a1794n96OK af1r0q0a1890n96OK
+def af1r0q0a2082n192:Nat:=af1r0q0a2082n96+(af1r0q0a2178n96<<<0)
+theorem af1r0q0a2082n192OK:bitSeg 0 allFYJActual 1 0 2082 192=af1r0q0a2082n192:=joinAP 0 allFYJActual 1 0 2082 96 96 af1r0q0a2082n96 af1r0q0a2178n96 af1r0q0a2082n96OK af1r0q0a2178n96OK
+def af1r0q0a1986n288:Nat:=af1r0q0a1986n96+(af1r0q0a2082n192<<<0)
+theorem af1r0q0a1986n288OK:bitSeg 0 allFYJActual 1 0 1986 288=af1r0q0a1986n288:=joinAP 0 allFYJActual 1 0 1986 96 192 af1r0q0a1986n96 af1r0q0a2082n192 af1r0q0a1986n96OK af1r0q0a2082n192OK
+def af1r0q0a1794n480:Nat:=af1r0q0a1794n192+(af1r0q0a1986n288<<<0)
+theorem af1r0q0a1794n480OK:bitSeg 0 allFYJActual 1 0 1794 480=af1r0q0a1794n480:=joinAP 0 allFYJActual 1 0 1794 192 288 af1r0q0a1794n192 af1r0q0a1986n288 af1r0q0a1794n192OK af1r0q0a1986n288OK
+def af1r0q0a2370n192:Nat:=af1r0q0a2370n96+(af1r0q0a2466n96<<<0)
+theorem af1r0q0a2370n192OK:bitSeg 0 allFYJActual 1 0 2370 192=af1r0q0a2370n192:=joinAP 0 allFYJActual 1 0 2370 96 96 af1r0q0a2370n96 af1r0q0a2466n96 af1r0q0a2370n96OK af1r0q0a2466n96OK
+def af1r0q0a2274n288:Nat:=af1r0q0a2274n96+(af1r0q0a2370n192<<<0)
+theorem af1r0q0a2274n288OK:bitSeg 0 allFYJActual 1 0 2274 288=af1r0q0a2274n288:=joinAP 0 allFYJActual 1 0 2274 96 192 af1r0q0a2274n96 af1r0q0a2370n192 af1r0q0a2274n96OK af1r0q0a2370n192OK
+def af1r0q0a2658n192:Nat:=af1r0q0a2658n96+(af1r0q0a2754n96<<<0)
+theorem af1r0q0a2658n192OK:bitSeg 0 allFYJActual 1 0 2658 192=af1r0q0a2658n192:=joinAP 0 allFYJActual 1 0 2658 96 96 af1r0q0a2658n96 af1r0q0a2754n96 af1r0q0a2658n96OK af1r0q0a2754n96OK
+def af1r0q0a2562n288:Nat:=af1r0q0a2562n96+(af1r0q0a2658n192<<<0)
+theorem af1r0q0a2562n288OK:bitSeg 0 allFYJActual 1 0 2562 288=af1r0q0a2562n288:=joinAP 0 allFYJActual 1 0 2562 96 192 af1r0q0a2562n96 af1r0q0a2658n192 af1r0q0a2562n96OK af1r0q0a2658n192OK
+def af1r0q0a2274n576:Nat:=af1r0q0a2274n288+(af1r0q0a2562n288<<<0)
+theorem af1r0q0a2274n576OK:bitSeg 0 allFYJActual 1 0 2274 576=af1r0q0a2274n576:=joinAP 0 allFYJActual 1 0 2274 288 288 af1r0q0a2274n288 af1r0q0a2562n288 af1r0q0a2274n288OK af1r0q0a2562n288OK
+def af1r0q0a1794n1056:Nat:=af1r0q0a1794n480+(af1r0q0a2274n576<<<0)
+theorem af1r0q0a1794n1056OK:bitSeg 0 allFYJActual 1 0 1794 1056=af1r0q0a1794n1056:=joinAP 0 allFYJActual 1 0 1794 480 576 af1r0q0a1794n480 af1r0q0a2274n576 af1r0q0a1794n480OK af1r0q0a2274n576OK
+def af1r0q0a834n2016:Nat:=af1r0q0a834n960+(af1r0q0a1794n1056<<<0)
+theorem af1r0q0a834n2016OK:bitSeg 0 allFYJActual 1 0 834 2016=af1r0q0a834n2016:=joinAP 0 allFYJActual 1 0 834 960 1056 af1r0q0a834n960 af1r0q0a1794n1056 af1r0q0a834n960OK af1r0q0a1794n1056OK
+def af1r0q0a2850n192:Nat:=af1r0q0a2850n96+(af1r0q0a2946n96<<<0)
+theorem af1r0q0a2850n192OK:bitSeg 0 allFYJActual 1 0 2850 192=af1r0q0a2850n192:=joinAP 0 allFYJActual 1 0 2850 96 96 af1r0q0a2850n96 af1r0q0a2946n96 af1r0q0a2850n96OK af1r0q0a2946n96OK
+def af1r0q0a3138n192:Nat:=af1r0q0a3138n96+(af1r0q0a3234n96<<<0)
+theorem af1r0q0a3138n192OK:bitSeg 0 allFYJActual 1 0 3138 192=af1r0q0a3138n192:=joinAP 0 allFYJActual 1 0 3138 96 96 af1r0q0a3138n96 af1r0q0a3234n96 af1r0q0a3138n96OK af1r0q0a3234n96OK
+def af1r0q0a3042n288:Nat:=af1r0q0a3042n96+(af1r0q0a3138n192<<<0)
+theorem af1r0q0a3042n288OK:bitSeg 0 allFYJActual 1 0 3042 288=af1r0q0a3042n288:=joinAP 0 allFYJActual 1 0 3042 96 192 af1r0q0a3042n96 af1r0q0a3138n192 af1r0q0a3042n96OK af1r0q0a3138n192OK
+def af1r0q0a2850n480:Nat:=af1r0q0a2850n192+(af1r0q0a3042n288<<<0)
+theorem af1r0q0a2850n480OK:bitSeg 0 allFYJActual 1 0 2850 480=af1r0q0a2850n480:=joinAP 0 allFYJActual 1 0 2850 192 288 af1r0q0a2850n192 af1r0q0a3042n288 af1r0q0a2850n192OK af1r0q0a3042n288OK
+def af1r0q0a3426n192:Nat:=af1r0q0a3426n96+(af1r0q0a3522n96<<<0)
+theorem af1r0q0a3426n192OK:bitSeg 0 allFYJActual 1 0 3426 192=af1r0q0a3426n192:=joinAP 0 allFYJActual 1 0 3426 96 96 af1r0q0a3426n96 af1r0q0a3522n96 af1r0q0a3426n96OK af1r0q0a3522n96OK
+def af1r0q0a3330n288:Nat:=af1r0q0a3330n96+(af1r0q0a3426n192<<<0)
+theorem af1r0q0a3330n288OK:bitSeg 0 allFYJActual 1 0 3330 288=af1r0q0a3330n288:=joinAP 0 allFYJActual 1 0 3330 96 192 af1r0q0a3330n96 af1r0q0a3426n192 af1r0q0a3330n96OK af1r0q0a3426n192OK
+def af1r0q0a3714n192:Nat:=af1r0q0a3714n96+(af1r0q0a3810n96<<<0)
+theorem af1r0q0a3714n192OK:bitSeg 0 allFYJActual 1 0 3714 192=af1r0q0a3714n192:=joinAP 0 allFYJActual 1 0 3714 96 96 af1r0q0a3714n96 af1r0q0a3810n96 af1r0q0a3714n96OK af1r0q0a3810n96OK
+def af1r0q0a3618n288:Nat:=af1r0q0a3618n96+(af1r0q0a3714n192<<<0)
+theorem af1r0q0a3618n288OK:bitSeg 0 allFYJActual 1 0 3618 288=af1r0q0a3618n288:=joinAP 0 allFYJActual 1 0 3618 96 192 af1r0q0a3618n96 af1r0q0a3714n192 af1r0q0a3618n96OK af1r0q0a3714n192OK
+def af1r0q0a3330n576:Nat:=af1r0q0a3330n288+(af1r0q0a3618n288<<<0)
+theorem af1r0q0a3330n576OK:bitSeg 0 allFYJActual 1 0 3330 576=af1r0q0a3330n576:=joinAP 0 allFYJActual 1 0 3330 288 288 af1r0q0a3330n288 af1r0q0a3618n288 af1r0q0a3330n288OK af1r0q0a3618n288OK
+def af1r0q0a2850n1056:Nat:=af1r0q0a2850n480+(af1r0q0a3330n576<<<0)
+theorem af1r0q0a2850n1056OK:bitSeg 0 allFYJActual 1 0 2850 1056=af1r0q0a2850n1056:=joinAP 0 allFYJActual 1 0 2850 480 576 af1r0q0a2850n480 af1r0q0a3330n576 af1r0q0a2850n480OK af1r0q0a3330n576OK
+def af1r0q0a3906n192:Nat:=af1r0q0a3906n96+(af1r0q0a4002n96<<<0)
+theorem af1r0q0a3906n192OK:bitSeg 0 allFYJActual 1 0 3906 192=af1r0q0a3906n192:=joinAP 0 allFYJActual 1 0 3906 96 96 af1r0q0a3906n96 af1r0q0a4002n96 af1r0q0a3906n96OK af1r0q0a4002n96OK
+def af1r0q0a4194n192:Nat:=af1r0q0a4194n96+(af1r0q0a4290n96<<<0)
+theorem af1r0q0a4194n192OK:bitSeg 0 allFYJActual 1 0 4194 192=af1r0q0a4194n192:=joinAP 0 allFYJActual 1 0 4194 96 96 af1r0q0a4194n96 af1r0q0a4290n96 af1r0q0a4194n96OK af1r0q0a4290n96OK
+def af1r0q0a4098n288:Nat:=af1r0q0a4098n96+(af1r0q0a4194n192<<<0)
+theorem af1r0q0a4098n288OK:bitSeg 0 allFYJActual 1 0 4098 288=af1r0q0a4098n288:=joinAP 0 allFYJActual 1 0 4098 96 192 af1r0q0a4098n96 af1r0q0a4194n192 af1r0q0a4098n96OK af1r0q0a4194n192OK
+def af1r0q0a3906n480:Nat:=af1r0q0a3906n192+(af1r0q0a4098n288<<<0)
+theorem af1r0q0a3906n480OK:bitSeg 0 allFYJActual 1 0 3906 480=af1r0q0a3906n480:=joinAP 0 allFYJActual 1 0 3906 192 288 af1r0q0a3906n192 af1r0q0a4098n288 af1r0q0a3906n192OK af1r0q0a4098n288OK
+def af1r0q0a4482n192:Nat:=af1r0q0a4482n96+(af1r0q0a4578n96<<<0)
+theorem af1r0q0a4482n192OK:bitSeg 0 allFYJActual 1 0 4482 192=af1r0q0a4482n192:=joinAP 0 allFYJActual 1 0 4482 96 96 af1r0q0a4482n96 af1r0q0a4578n96 af1r0q0a4482n96OK af1r0q0a4578n96OK
+def af1r0q0a4386n288:Nat:=af1r0q0a4386n96+(af1r0q0a4482n192<<<0)
+theorem af1r0q0a4386n288OK:bitSeg 0 allFYJActual 1 0 4386 288=af1r0q0a4386n288:=joinAP 0 allFYJActual 1 0 4386 96 192 af1r0q0a4386n96 af1r0q0a4482n192 af1r0q0a4386n96OK af1r0q0a4482n192OK
+def af1r0q0a4770n164:Nat:=af1r0q0a4770n96+(af1r0q0a4866n68<<<0)
+theorem af1r0q0a4770n164OK:bitSeg 0 allFYJActual 1 0 4770 164=af1r0q0a4770n164:=joinAP 0 allFYJActual 1 0 4770 96 68 af1r0q0a4770n96 af1r0q0a4866n68 af1r0q0a4770n96OK af1r0q0a4866n68OK
+def af1r0q0a4674n260:Nat:=af1r0q0a4674n96+(af1r0q0a4770n164<<<0)
+theorem af1r0q0a4674n260OK:bitSeg 0 allFYJActual 1 0 4674 260=af1r0q0a4674n260:=joinAP 0 allFYJActual 1 0 4674 96 164 af1r0q0a4674n96 af1r0q0a4770n164 af1r0q0a4674n96OK af1r0q0a4770n164OK
+def af1r0q0a4386n548:Nat:=af1r0q0a4386n288+(af1r0q0a4674n260<<<0)
+theorem af1r0q0a4386n548OK:bitSeg 0 allFYJActual 1 0 4386 548=af1r0q0a4386n548:=joinAP 0 allFYJActual 1 0 4386 288 260 af1r0q0a4386n288 af1r0q0a4674n260 af1r0q0a4386n288OK af1r0q0a4674n260OK
+def af1r0q0a3906n1028:Nat:=af1r0q0a3906n480+(af1r0q0a4386n548<<<0)
+theorem af1r0q0a3906n1028OK:bitSeg 0 allFYJActual 1 0 3906 1028=af1r0q0a3906n1028:=joinAP 0 allFYJActual 1 0 3906 480 548 af1r0q0a3906n480 af1r0q0a4386n548 af1r0q0a3906n480OK af1r0q0a4386n548OK
+def af1r0q0a2850n2084:Nat:=af1r0q0a2850n1056+(af1r0q0a3906n1028<<<0)
+theorem af1r0q0a2850n2084OK:bitSeg 0 allFYJActual 1 0 2850 2084=af1r0q0a2850n2084:=joinAP 0 allFYJActual 1 0 2850 1056 1028 af1r0q0a2850n1056 af1r0q0a3906n1028 af1r0q0a2850n1056OK af1r0q0a3906n1028OK
+def af1r0q0a834n4100:Nat:=af1r0q0a834n2016+(af1r0q0a2850n2084<<<0)
+theorem af1r0q0a834n4100OK:bitSeg 0 allFYJActual 1 0 834 4100=af1r0q0a834n4100:=joinAP 0 allFYJActual 1 0 834 2016 2084 af1r0q0a834n2016 af1r0q0a2850n2084 af1r0q0a834n2016OK af1r0q0a2850n2084OK
+theorem ax1msa0:msa allFYJActual 1 0=massExt 1 0 af1r0q0a834n4100:=extendMass _ _ _ _ af1r0q0a834n4100OK
+def af1r1q0a834n192:Nat:=af1r1q0a834n96+(af1r1q0a930n96<<<0)
+theorem af1r1q0a834n192OK:bitSeg 0 allFYJActual 1 1 834 192=af1r1q0a834n192:=joinAP 0 allFYJActual 1 1 834 96 96 af1r1q0a834n96 af1r1q0a930n96 af1r1q0a834n96OK af1r1q0a930n96OK
+def af1r1q0a1122n192:Nat:=af1r1q0a1122n96+(af1r1q0a1218n96<<<0)
+theorem af1r1q0a1122n192OK:bitSeg 0 allFYJActual 1 1 1122 192=af1r1q0a1122n192:=joinAP 0 allFYJActual 1 1 1122 96 96 af1r1q0a1122n96 af1r1q0a1218n96 af1r1q0a1122n96OK af1r1q0a1218n96OK
+def af1r1q0a1026n288:Nat:=af1r1q0a1026n96+(af1r1q0a1122n192<<<0)
+theorem af1r1q0a1026n288OK:bitSeg 0 allFYJActual 1 1 1026 288=af1r1q0a1026n288:=joinAP 0 allFYJActual 1 1 1026 96 192 af1r1q0a1026n96 af1r1q0a1122n192 af1r1q0a1026n96OK af1r1q0a1122n192OK
+def af1r1q0a834n480:Nat:=af1r1q0a834n192+(af1r1q0a1026n288<<<0)
+theorem af1r1q0a834n480OK:bitSeg 0 allFYJActual 1 1 834 480=af1r1q0a834n480:=joinAP 0 allFYJActual 1 1 834 192 288 af1r1q0a834n192 af1r1q0a1026n288 af1r1q0a834n192OK af1r1q0a1026n288OK
+def af1r1q0a1314n192:Nat:=af1r1q0a1314n96+(af1r1q0a1410n96<<<0)
+theorem af1r1q0a1314n192OK:bitSeg 0 allFYJActual 1 1 1314 192=af1r1q0a1314n192:=joinAP 0 allFYJActual 1 1 1314 96 96 af1r1q0a1314n96 af1r1q0a1410n96 af1r1q0a1314n96OK af1r1q0a1410n96OK
+def af1r1q0a1602n192:Nat:=af1r1q0a1602n96+(af1r1q0a1698n96<<<0)
+theorem af1r1q0a1602n192OK:bitSeg 0 allFYJActual 1 1 1602 192=af1r1q0a1602n192:=joinAP 0 allFYJActual 1 1 1602 96 96 af1r1q0a1602n96 af1r1q0a1698n96 af1r1q0a1602n96OK af1r1q0a1698n96OK
+def af1r1q0a1506n288:Nat:=af1r1q0a1506n96+(af1r1q0a1602n192<<<0)
+theorem af1r1q0a1506n288OK:bitSeg 0 allFYJActual 1 1 1506 288=af1r1q0a1506n288:=joinAP 0 allFYJActual 1 1 1506 96 192 af1r1q0a1506n96 af1r1q0a1602n192 af1r1q0a1506n96OK af1r1q0a1602n192OK
+def af1r1q0a1314n480:Nat:=af1r1q0a1314n192+(af1r1q0a1506n288<<<0)
+theorem af1r1q0a1314n480OK:bitSeg 0 allFYJActual 1 1 1314 480=af1r1q0a1314n480:=joinAP 0 allFYJActual 1 1 1314 192 288 af1r1q0a1314n192 af1r1q0a1506n288 af1r1q0a1314n192OK af1r1q0a1506n288OK
+def af1r1q0a834n960:Nat:=af1r1q0a834n480+(af1r1q0a1314n480<<<0)
+theorem af1r1q0a834n960OK:bitSeg 0 allFYJActual 1 1 834 960=af1r1q0a834n960:=joinAP 0 allFYJActual 1 1 834 480 480 af1r1q0a834n480 af1r1q0a1314n480 af1r1q0a834n480OK af1r1q0a1314n480OK
+def af1r1q0a1794n192:Nat:=af1r1q0a1794n96+(af1r1q0a1890n96<<<0)
+theorem af1r1q0a1794n192OK:bitSeg 0 allFYJActual 1 1 1794 192=af1r1q0a1794n192:=joinAP 0 allFYJActual 1 1 1794 96 96 af1r1q0a1794n96 af1r1q0a1890n96 af1r1q0a1794n96OK af1r1q0a1890n96OK
+def af1r1q0a2082n192:Nat:=af1r1q0a2082n96+(af1r1q0a2178n96<<<0)
+theorem af1r1q0a2082n192OK:bitSeg 0 allFYJActual 1 1 2082 192=af1r1q0a2082n192:=joinAP 0 allFYJActual 1 1 2082 96 96 af1r1q0a2082n96 af1r1q0a2178n96 af1r1q0a2082n96OK af1r1q0a2178n96OK
+def af1r1q0a1986n288:Nat:=af1r1q0a1986n96+(af1r1q0a2082n192<<<0)
+theorem af1r1q0a1986n288OK:bitSeg 0 allFYJActual 1 1 1986 288=af1r1q0a1986n288:=joinAP 0 allFYJActual 1 1 1986 96 192 af1r1q0a1986n96 af1r1q0a2082n192 af1r1q0a1986n96OK af1r1q0a2082n192OK
+def af1r1q0a1794n480:Nat:=af1r1q0a1794n192+(af1r1q0a1986n288<<<0)
+theorem af1r1q0a1794n480OK:bitSeg 0 allFYJActual 1 1 1794 480=af1r1q0a1794n480:=joinAP 0 allFYJActual 1 1 1794 192 288 af1r1q0a1794n192 af1r1q0a1986n288 af1r1q0a1794n192OK af1r1q0a1986n288OK
+def af1r1q0a2370n192:Nat:=af1r1q0a2370n96+(af1r1q0a2466n96<<<0)
+theorem af1r1q0a2370n192OK:bitSeg 0 allFYJActual 1 1 2370 192=af1r1q0a2370n192:=joinAP 0 allFYJActual 1 1 2370 96 96 af1r1q0a2370n96 af1r1q0a2466n96 af1r1q0a2370n96OK af1r1q0a2466n96OK
+def af1r1q0a2274n288:Nat:=af1r1q0a2274n96+(af1r1q0a2370n192<<<0)
+theorem af1r1q0a2274n288OK:bitSeg 0 allFYJActual 1 1 2274 288=af1r1q0a2274n288:=joinAP 0 allFYJActual 1 1 2274 96 192 af1r1q0a2274n96 af1r1q0a2370n192 af1r1q0a2274n96OK af1r1q0a2370n192OK
+def af1r1q0a2658n192:Nat:=af1r1q0a2658n96+(af1r1q0a2754n96<<<0)
+theorem af1r1q0a2658n192OK:bitSeg 0 allFYJActual 1 1 2658 192=af1r1q0a2658n192:=joinAP 0 allFYJActual 1 1 2658 96 96 af1r1q0a2658n96 af1r1q0a2754n96 af1r1q0a2658n96OK af1r1q0a2754n96OK
+def af1r1q0a2562n288:Nat:=af1r1q0a2562n96+(af1r1q0a2658n192<<<0)
+theorem af1r1q0a2562n288OK:bitSeg 0 allFYJActual 1 1 2562 288=af1r1q0a2562n288:=joinAP 0 allFYJActual 1 1 2562 96 192 af1r1q0a2562n96 af1r1q0a2658n192 af1r1q0a2562n96OK af1r1q0a2658n192OK
+def af1r1q0a2274n576:Nat:=af1r1q0a2274n288+(af1r1q0a2562n288<<<0)
+theorem af1r1q0a2274n576OK:bitSeg 0 allFYJActual 1 1 2274 576=af1r1q0a2274n576:=joinAP 0 allFYJActual 1 1 2274 288 288 af1r1q0a2274n288 af1r1q0a2562n288 af1r1q0a2274n288OK af1r1q0a2562n288OK
+def af1r1q0a1794n1056:Nat:=af1r1q0a1794n480+(af1r1q0a2274n576<<<0)
+theorem af1r1q0a1794n1056OK:bitSeg 0 allFYJActual 1 1 1794 1056=af1r1q0a1794n1056:=joinAP 0 allFYJActual 1 1 1794 480 576 af1r1q0a1794n480 af1r1q0a2274n576 af1r1q0a1794n480OK af1r1q0a2274n576OK
+def af1r1q0a834n2016:Nat:=af1r1q0a834n960+(af1r1q0a1794n1056<<<0)
+theorem af1r1q0a834n2016OK:bitSeg 0 allFYJActual 1 1 834 2016=af1r1q0a834n2016:=joinAP 0 allFYJActual 1 1 834 960 1056 af1r1q0a834n960 af1r1q0a1794n1056 af1r1q0a834n960OK af1r1q0a1794n1056OK
+def af1r1q0a2850n192:Nat:=af1r1q0a2850n96+(af1r1q0a2946n96<<<0)
+theorem af1r1q0a2850n192OK:bitSeg 0 allFYJActual 1 1 2850 192=af1r1q0a2850n192:=joinAP 0 allFYJActual 1 1 2850 96 96 af1r1q0a2850n96 af1r1q0a2946n96 af1r1q0a2850n96OK af1r1q0a2946n96OK
+def af1r1q0a3138n192:Nat:=af1r1q0a3138n96+(af1r1q0a3234n96<<<0)
+theorem af1r1q0a3138n192OK:bitSeg 0 allFYJActual 1 1 3138 192=af1r1q0a3138n192:=joinAP 0 allFYJActual 1 1 3138 96 96 af1r1q0a3138n96 af1r1q0a3234n96 af1r1q0a3138n96OK af1r1q0a3234n96OK
+def af1r1q0a3042n288:Nat:=af1r1q0a3042n96+(af1r1q0a3138n192<<<0)
+theorem af1r1q0a3042n288OK:bitSeg 0 allFYJActual 1 1 3042 288=af1r1q0a3042n288:=joinAP 0 allFYJActual 1 1 3042 96 192 af1r1q0a3042n96 af1r1q0a3138n192 af1r1q0a3042n96OK af1r1q0a3138n192OK
+def af1r1q0a2850n480:Nat:=af1r1q0a2850n192+(af1r1q0a3042n288<<<0)
+theorem af1r1q0a2850n480OK:bitSeg 0 allFYJActual 1 1 2850 480=af1r1q0a2850n480:=joinAP 0 allFYJActual 1 1 2850 192 288 af1r1q0a2850n192 af1r1q0a3042n288 af1r1q0a2850n192OK af1r1q0a3042n288OK
+def af1r1q0a3426n192:Nat:=af1r1q0a3426n96+(af1r1q0a3522n96<<<0)
+theorem af1r1q0a3426n192OK:bitSeg 0 allFYJActual 1 1 3426 192=af1r1q0a3426n192:=joinAP 0 allFYJActual 1 1 3426 96 96 af1r1q0a3426n96 af1r1q0a3522n96 af1r1q0a3426n96OK af1r1q0a3522n96OK
+def af1r1q0a3330n288:Nat:=af1r1q0a3330n96+(af1r1q0a3426n192<<<0)
+theorem af1r1q0a3330n288OK:bitSeg 0 allFYJActual 1 1 3330 288=af1r1q0a3330n288:=joinAP 0 allFYJActual 1 1 3330 96 192 af1r1q0a3330n96 af1r1q0a3426n192 af1r1q0a3330n96OK af1r1q0a3426n192OK
+def af1r1q0a3714n192:Nat:=af1r1q0a3714n96+(af1r1q0a3810n96<<<0)
+theorem af1r1q0a3714n192OK:bitSeg 0 allFYJActual 1 1 3714 192=af1r1q0a3714n192:=joinAP 0 allFYJActual 1 1 3714 96 96 af1r1q0a3714n96 af1r1q0a3810n96 af1r1q0a3714n96OK af1r1q0a3810n96OK
+def af1r1q0a3618n288:Nat:=af1r1q0a3618n96+(af1r1q0a3714n192<<<0)
+theorem af1r1q0a3618n288OK:bitSeg 0 allFYJActual 1 1 3618 288=af1r1q0a3618n288:=joinAP 0 allFYJActual 1 1 3618 96 192 af1r1q0a3618n96 af1r1q0a3714n192 af1r1q0a3618n96OK af1r1q0a3714n192OK
+def af1r1q0a3330n576:Nat:=af1r1q0a3330n288+(af1r1q0a3618n288<<<0)
+theorem af1r1q0a3330n576OK:bitSeg 0 allFYJActual 1 1 3330 576=af1r1q0a3330n576:=joinAP 0 allFYJActual 1 1 3330 288 288 af1r1q0a3330n288 af1r1q0a3618n288 af1r1q0a3330n288OK af1r1q0a3618n288OK
+def af1r1q0a2850n1056:Nat:=af1r1q0a2850n480+(af1r1q0a3330n576<<<0)
+theorem af1r1q0a2850n1056OK:bitSeg 0 allFYJActual 1 1 2850 1056=af1r1q0a2850n1056:=joinAP 0 allFYJActual 1 1 2850 480 576 af1r1q0a2850n480 af1r1q0a3330n576 af1r1q0a2850n480OK af1r1q0a3330n576OK
+def af1r1q0a3906n192:Nat:=af1r1q0a3906n96+(af1r1q0a4002n96<<<0)
+theorem af1r1q0a3906n192OK:bitSeg 0 allFYJActual 1 1 3906 192=af1r1q0a3906n192:=joinAP 0 allFYJActual 1 1 3906 96 96 af1r1q0a3906n96 af1r1q0a4002n96 af1r1q0a3906n96OK af1r1q0a4002n96OK
+def af1r1q0a4194n192:Nat:=af1r1q0a4194n96+(af1r1q0a4290n96<<<0)
+theorem af1r1q0a4194n192OK:bitSeg 0 allFYJActual 1 1 4194 192=af1r1q0a4194n192:=joinAP 0 allFYJActual 1 1 4194 96 96 af1r1q0a4194n96 af1r1q0a4290n96 af1r1q0a4194n96OK af1r1q0a4290n96OK
+def af1r1q0a4098n288:Nat:=af1r1q0a4098n96+(af1r1q0a4194n192<<<0)
+theorem af1r1q0a4098n288OK:bitSeg 0 allFYJActual 1 1 4098 288=af1r1q0a4098n288:=joinAP 0 allFYJActual 1 1 4098 96 192 af1r1q0a4098n96 af1r1q0a4194n192 af1r1q0a4098n96OK af1r1q0a4194n192OK
+def af1r1q0a3906n480:Nat:=af1r1q0a3906n192+(af1r1q0a4098n288<<<0)
+theorem af1r1q0a3906n480OK:bitSeg 0 allFYJActual 1 1 3906 480=af1r1q0a3906n480:=joinAP 0 allFYJActual 1 1 3906 192 288 af1r1q0a3906n192 af1r1q0a4098n288 af1r1q0a3906n192OK af1r1q0a4098n288OK
+def af1r1q0a4482n192:Nat:=af1r1q0a4482n96+(af1r1q0a4578n96<<<0)
+theorem af1r1q0a4482n192OK:bitSeg 0 allFYJActual 1 1 4482 192=af1r1q0a4482n192:=joinAP 0 allFYJActual 1 1 4482 96 96 af1r1q0a4482n96 af1r1q0a4578n96 af1r1q0a4482n96OK af1r1q0a4578n96OK
+def af1r1q0a4386n288:Nat:=af1r1q0a4386n96+(af1r1q0a4482n192<<<0)
+theorem af1r1q0a4386n288OK:bitSeg 0 allFYJActual 1 1 4386 288=af1r1q0a4386n288:=joinAP 0 allFYJActual 1 1 4386 96 192 af1r1q0a4386n96 af1r1q0a4482n192 af1r1q0a4386n96OK af1r1q0a4482n192OK
+def af1r1q0a4770n164:Nat:=af1r1q0a4770n96+(af1r1q0a4866n68<<<0)
+theorem af1r1q0a4770n164OK:bitSeg 0 allFYJActual 1 1 4770 164=af1r1q0a4770n164:=joinAP 0 allFYJActual 1 1 4770 96 68 af1r1q0a4770n96 af1r1q0a4866n68 af1r1q0a4770n96OK af1r1q0a4866n68OK
+def af1r1q0a4674n260:Nat:=af1r1q0a4674n96+(af1r1q0a4770n164<<<0)
+theorem af1r1q0a4674n260OK:bitSeg 0 allFYJActual 1 1 4674 260=af1r1q0a4674n260:=joinAP 0 allFYJActual 1 1 4674 96 164 af1r1q0a4674n96 af1r1q0a4770n164 af1r1q0a4674n96OK af1r1q0a4770n164OK
+def af1r1q0a4386n548:Nat:=af1r1q0a4386n288+(af1r1q0a4674n260<<<0)
+theorem af1r1q0a4386n548OK:bitSeg 0 allFYJActual 1 1 4386 548=af1r1q0a4386n548:=joinAP 0 allFYJActual 1 1 4386 288 260 af1r1q0a4386n288 af1r1q0a4674n260 af1r1q0a4386n288OK af1r1q0a4674n260OK
+def af1r1q0a3906n1028:Nat:=af1r1q0a3906n480+(af1r1q0a4386n548<<<0)
+theorem af1r1q0a3906n1028OK:bitSeg 0 allFYJActual 1 1 3906 1028=af1r1q0a3906n1028:=joinAP 0 allFYJActual 1 1 3906 480 548 af1r1q0a3906n480 af1r1q0a4386n548 af1r1q0a3906n480OK af1r1q0a4386n548OK
+def af1r1q0a2850n2084:Nat:=af1r1q0a2850n1056+(af1r1q0a3906n1028<<<0)
+theorem af1r1q0a2850n2084OK:bitSeg 0 allFYJActual 1 1 2850 2084=af1r1q0a2850n2084:=joinAP 0 allFYJActual 1 1 2850 1056 1028 af1r1q0a2850n1056 af1r1q0a3906n1028 af1r1q0a2850n1056OK af1r1q0a3906n1028OK
+def af1r1q0a834n4100:Nat:=af1r1q0a834n2016+(af1r1q0a2850n2084<<<0)
+theorem af1r1q0a834n4100OK:bitSeg 0 allFYJActual 1 1 834 4100=af1r1q0a834n4100:=joinAP 0 allFYJActual 1 1 834 2016 2084 af1r1q0a834n2016 af1r1q0a2850n2084 af1r1q0a834n2016OK af1r1q0a2850n2084OK
+theorem ax1msa1:msa allFYJActual 1 1=massExt 1 1 af1r1q0a834n4100:=extendMass _ _ _ _ af1r1q0a834n4100OK
+def af1r2q0a834n192:Nat:=af1r2q0a834n96+(af1r2q0a930n96<<<0)
+theorem af1r2q0a834n192OK:bitSeg 0 allFYJActual 1 2 834 192=af1r2q0a834n192:=joinAP 0 allFYJActual 1 2 834 96 96 af1r2q0a834n96 af1r2q0a930n96 af1r2q0a834n96OK af1r2q0a930n96OK
+def af1r2q0a1122n192:Nat:=af1r2q0a1122n96+(af1r2q0a1218n96<<<0)
+theorem af1r2q0a1122n192OK:bitSeg 0 allFYJActual 1 2 1122 192=af1r2q0a1122n192:=joinAP 0 allFYJActual 1 2 1122 96 96 af1r2q0a1122n96 af1r2q0a1218n96 af1r2q0a1122n96OK af1r2q0a1218n96OK
+def af1r2q0a1026n288:Nat:=af1r2q0a1026n96+(af1r2q0a1122n192<<<0)
+theorem af1r2q0a1026n288OK:bitSeg 0 allFYJActual 1 2 1026 288=af1r2q0a1026n288:=joinAP 0 allFYJActual 1 2 1026 96 192 af1r2q0a1026n96 af1r2q0a1122n192 af1r2q0a1026n96OK af1r2q0a1122n192OK
+def af1r2q0a834n480:Nat:=af1r2q0a834n192+(af1r2q0a1026n288<<<0)
+theorem af1r2q0a834n480OK:bitSeg 0 allFYJActual 1 2 834 480=af1r2q0a834n480:=joinAP 0 allFYJActual 1 2 834 192 288 af1r2q0a834n192 af1r2q0a1026n288 af1r2q0a834n192OK af1r2q0a1026n288OK
+def af1r2q0a1314n192:Nat:=af1r2q0a1314n96+(af1r2q0a1410n96<<<0)
+theorem af1r2q0a1314n192OK:bitSeg 0 allFYJActual 1 2 1314 192=af1r2q0a1314n192:=joinAP 0 allFYJActual 1 2 1314 96 96 af1r2q0a1314n96 af1r2q0a1410n96 af1r2q0a1314n96OK af1r2q0a1410n96OK
+def af1r2q0a1602n192:Nat:=af1r2q0a1602n96+(af1r2q0a1698n96<<<0)
+theorem af1r2q0a1602n192OK:bitSeg 0 allFYJActual 1 2 1602 192=af1r2q0a1602n192:=joinAP 0 allFYJActual 1 2 1602 96 96 af1r2q0a1602n96 af1r2q0a1698n96 af1r2q0a1602n96OK af1r2q0a1698n96OK
+def af1r2q0a1506n288:Nat:=af1r2q0a1506n96+(af1r2q0a1602n192<<<0)
+theorem af1r2q0a1506n288OK:bitSeg 0 allFYJActual 1 2 1506 288=af1r2q0a1506n288:=joinAP 0 allFYJActual 1 2 1506 96 192 af1r2q0a1506n96 af1r2q0a1602n192 af1r2q0a1506n96OK af1r2q0a1602n192OK
+def af1r2q0a1314n480:Nat:=af1r2q0a1314n192+(af1r2q0a1506n288<<<0)
+theorem af1r2q0a1314n480OK:bitSeg 0 allFYJActual 1 2 1314 480=af1r2q0a1314n480:=joinAP 0 allFYJActual 1 2 1314 192 288 af1r2q0a1314n192 af1r2q0a1506n288 af1r2q0a1314n192OK af1r2q0a1506n288OK
+def af1r2q0a834n960:Nat:=af1r2q0a834n480+(af1r2q0a1314n480<<<0)
+theorem af1r2q0a834n960OK:bitSeg 0 allFYJActual 1 2 834 960=af1r2q0a834n960:=joinAP 0 allFYJActual 1 2 834 480 480 af1r2q0a834n480 af1r2q0a1314n480 af1r2q0a834n480OK af1r2q0a1314n480OK
+def af1r2q0a1794n192:Nat:=af1r2q0a1794n96+(af1r2q0a1890n96<<<0)
+theorem af1r2q0a1794n192OK:bitSeg 0 allFYJActual 1 2 1794 192=af1r2q0a1794n192:=joinAP 0 allFYJActual 1 2 1794 96 96 af1r2q0a1794n96 af1r2q0a1890n96 af1r2q0a1794n96OK af1r2q0a1890n96OK
+def af1r2q0a2082n192:Nat:=af1r2q0a2082n96+(af1r2q0a2178n96<<<0)
+theorem af1r2q0a2082n192OK:bitSeg 0 allFYJActual 1 2 2082 192=af1r2q0a2082n192:=joinAP 0 allFYJActual 1 2 2082 96 96 af1r2q0a2082n96 af1r2q0a2178n96 af1r2q0a2082n96OK af1r2q0a2178n96OK
+def af1r2q0a1986n288:Nat:=af1r2q0a1986n96+(af1r2q0a2082n192<<<0)
+theorem af1r2q0a1986n288OK:bitSeg 0 allFYJActual 1 2 1986 288=af1r2q0a1986n288:=joinAP 0 allFYJActual 1 2 1986 96 192 af1r2q0a1986n96 af1r2q0a2082n192 af1r2q0a1986n96OK af1r2q0a2082n192OK
+def af1r2q0a1794n480:Nat:=af1r2q0a1794n192+(af1r2q0a1986n288<<<0)
+theorem af1r2q0a1794n480OK:bitSeg 0 allFYJActual 1 2 1794 480=af1r2q0a1794n480:=joinAP 0 allFYJActual 1 2 1794 192 288 af1r2q0a1794n192 af1r2q0a1986n288 af1r2q0a1794n192OK af1r2q0a1986n288OK
+def af1r2q0a2370n192:Nat:=af1r2q0a2370n96+(af1r2q0a2466n96<<<0)
+theorem af1r2q0a2370n192OK:bitSeg 0 allFYJActual 1 2 2370 192=af1r2q0a2370n192:=joinAP 0 allFYJActual 1 2 2370 96 96 af1r2q0a2370n96 af1r2q0a2466n96 af1r2q0a2370n96OK af1r2q0a2466n96OK
+def af1r2q0a2274n288:Nat:=af1r2q0a2274n96+(af1r2q0a2370n192<<<0)
+theorem af1r2q0a2274n288OK:bitSeg 0 allFYJActual 1 2 2274 288=af1r2q0a2274n288:=joinAP 0 allFYJActual 1 2 2274 96 192 af1r2q0a2274n96 af1r2q0a2370n192 af1r2q0a2274n96OK af1r2q0a2370n192OK
+def af1r2q0a2658n192:Nat:=af1r2q0a2658n96+(af1r2q0a2754n96<<<0)
+theorem af1r2q0a2658n192OK:bitSeg 0 allFYJActual 1 2 2658 192=af1r2q0a2658n192:=joinAP 0 allFYJActual 1 2 2658 96 96 af1r2q0a2658n96 af1r2q0a2754n96 af1r2q0a2658n96OK af1r2q0a2754n96OK
+def af1r2q0a2562n288:Nat:=af1r2q0a2562n96+(af1r2q0a2658n192<<<0)
+theorem af1r2q0a2562n288OK:bitSeg 0 allFYJActual 1 2 2562 288=af1r2q0a2562n288:=joinAP 0 allFYJActual 1 2 2562 96 192 af1r2q0a2562n96 af1r2q0a2658n192 af1r2q0a2562n96OK af1r2q0a2658n192OK
+def af1r2q0a2274n576:Nat:=af1r2q0a2274n288+(af1r2q0a2562n288<<<0)
+theorem af1r2q0a2274n576OK:bitSeg 0 allFYJActual 1 2 2274 576=af1r2q0a2274n576:=joinAP 0 allFYJActual 1 2 2274 288 288 af1r2q0a2274n288 af1r2q0a2562n288 af1r2q0a2274n288OK af1r2q0a2562n288OK
+def af1r2q0a1794n1056:Nat:=af1r2q0a1794n480+(af1r2q0a2274n576<<<0)
+theorem af1r2q0a1794n1056OK:bitSeg 0 allFYJActual 1 2 1794 1056=af1r2q0a1794n1056:=joinAP 0 allFYJActual 1 2 1794 480 576 af1r2q0a1794n480 af1r2q0a2274n576 af1r2q0a1794n480OK af1r2q0a2274n576OK
+def af1r2q0a834n2016:Nat:=af1r2q0a834n960+(af1r2q0a1794n1056<<<0)
+theorem af1r2q0a834n2016OK:bitSeg 0 allFYJActual 1 2 834 2016=af1r2q0a834n2016:=joinAP 0 allFYJActual 1 2 834 960 1056 af1r2q0a834n960 af1r2q0a1794n1056 af1r2q0a834n960OK af1r2q0a1794n1056OK
+def af1r2q0a2850n192:Nat:=af1r2q0a2850n96+(af1r2q0a2946n96<<<0)
+theorem af1r2q0a2850n192OK:bitSeg 0 allFYJActual 1 2 2850 192=af1r2q0a2850n192:=joinAP 0 allFYJActual 1 2 2850 96 96 af1r2q0a2850n96 af1r2q0a2946n96 af1r2q0a2850n96OK af1r2q0a2946n96OK
+def af1r2q0a3138n192:Nat:=af1r2q0a3138n96+(af1r2q0a3234n96<<<0)
+theorem af1r2q0a3138n192OK:bitSeg 0 allFYJActual 1 2 3138 192=af1r2q0a3138n192:=joinAP 0 allFYJActual 1 2 3138 96 96 af1r2q0a3138n96 af1r2q0a3234n96 af1r2q0a3138n96OK af1r2q0a3234n96OK
+def af1r2q0a3042n288:Nat:=af1r2q0a3042n96+(af1r2q0a3138n192<<<0)
+theorem af1r2q0a3042n288OK:bitSeg 0 allFYJActual 1 2 3042 288=af1r2q0a3042n288:=joinAP 0 allFYJActual 1 2 3042 96 192 af1r2q0a3042n96 af1r2q0a3138n192 af1r2q0a3042n96OK af1r2q0a3138n192OK
+def af1r2q0a2850n480:Nat:=af1r2q0a2850n192+(af1r2q0a3042n288<<<0)
+theorem af1r2q0a2850n480OK:bitSeg 0 allFYJActual 1 2 2850 480=af1r2q0a2850n480:=joinAP 0 allFYJActual 1 2 2850 192 288 af1r2q0a2850n192 af1r2q0a3042n288 af1r2q0a2850n192OK af1r2q0a3042n288OK
+def af1r2q0a3426n192:Nat:=af1r2q0a3426n96+(af1r2q0a3522n96<<<0)
+theorem af1r2q0a3426n192OK:bitSeg 0 allFYJActual 1 2 3426 192=af1r2q0a3426n192:=joinAP 0 allFYJActual 1 2 3426 96 96 af1r2q0a3426n96 af1r2q0a3522n96 af1r2q0a3426n96OK af1r2q0a3522n96OK
+def af1r2q0a3330n288:Nat:=af1r2q0a3330n96+(af1r2q0a3426n192<<<0)
+theorem af1r2q0a3330n288OK:bitSeg 0 allFYJActual 1 2 3330 288=af1r2q0a3330n288:=joinAP 0 allFYJActual 1 2 3330 96 192 af1r2q0a3330n96 af1r2q0a3426n192 af1r2q0a3330n96OK af1r2q0a3426n192OK
+def af1r2q0a3714n192:Nat:=af1r2q0a3714n96+(af1r2q0a3810n96<<<0)
+theorem af1r2q0a3714n192OK:bitSeg 0 allFYJActual 1 2 3714 192=af1r2q0a3714n192:=joinAP 0 allFYJActual 1 2 3714 96 96 af1r2q0a3714n96 af1r2q0a3810n96 af1r2q0a3714n96OK af1r2q0a3810n96OK
+def af1r2q0a3618n288:Nat:=af1r2q0a3618n96+(af1r2q0a3714n192<<<0)
+theorem af1r2q0a3618n288OK:bitSeg 0 allFYJActual 1 2 3618 288=af1r2q0a3618n288:=joinAP 0 allFYJActual 1 2 3618 96 192 af1r2q0a3618n96 af1r2q0a3714n192 af1r2q0a3618n96OK af1r2q0a3714n192OK
+def af1r2q0a3330n576:Nat:=af1r2q0a3330n288+(af1r2q0a3618n288<<<0)
+theorem af1r2q0a3330n576OK:bitSeg 0 allFYJActual 1 2 3330 576=af1r2q0a3330n576:=joinAP 0 allFYJActual 1 2 3330 288 288 af1r2q0a3330n288 af1r2q0a3618n288 af1r2q0a3330n288OK af1r2q0a3618n288OK
+def af1r2q0a2850n1056:Nat:=af1r2q0a2850n480+(af1r2q0a3330n576<<<0)
+theorem af1r2q0a2850n1056OK:bitSeg 0 allFYJActual 1 2 2850 1056=af1r2q0a2850n1056:=joinAP 0 allFYJActual 1 2 2850 480 576 af1r2q0a2850n480 af1r2q0a3330n576 af1r2q0a2850n480OK af1r2q0a3330n576OK
+def af1r2q0a3906n192:Nat:=af1r2q0a3906n96+(af1r2q0a4002n96<<<0)
+theorem af1r2q0a3906n192OK:bitSeg 0 allFYJActual 1 2 3906 192=af1r2q0a3906n192:=joinAP 0 allFYJActual 1 2 3906 96 96 af1r2q0a3906n96 af1r2q0a4002n96 af1r2q0a3906n96OK af1r2q0a4002n96OK
+def af1r2q0a4194n192:Nat:=af1r2q0a4194n96+(af1r2q0a4290n96<<<0)
+theorem af1r2q0a4194n192OK:bitSeg 0 allFYJActual 1 2 4194 192=af1r2q0a4194n192:=joinAP 0 allFYJActual 1 2 4194 96 96 af1r2q0a4194n96 af1r2q0a4290n96 af1r2q0a4194n96OK af1r2q0a4290n96OK
+def af1r2q0a4098n288:Nat:=af1r2q0a4098n96+(af1r2q0a4194n192<<<0)
+theorem af1r2q0a4098n288OK:bitSeg 0 allFYJActual 1 2 4098 288=af1r2q0a4098n288:=joinAP 0 allFYJActual 1 2 4098 96 192 af1r2q0a4098n96 af1r2q0a4194n192 af1r2q0a4098n96OK af1r2q0a4194n192OK
+def af1r2q0a3906n480:Nat:=af1r2q0a3906n192+(af1r2q0a4098n288<<<0)
+theorem af1r2q0a3906n480OK:bitSeg 0 allFYJActual 1 2 3906 480=af1r2q0a3906n480:=joinAP 0 allFYJActual 1 2 3906 192 288 af1r2q0a3906n192 af1r2q0a4098n288 af1r2q0a3906n192OK af1r2q0a4098n288OK
+def af1r2q0a4482n192:Nat:=af1r2q0a4482n96+(af1r2q0a4578n96<<<0)
+theorem af1r2q0a4482n192OK:bitSeg 0 allFYJActual 1 2 4482 192=af1r2q0a4482n192:=joinAP 0 allFYJActual 1 2 4482 96 96 af1r2q0a4482n96 af1r2q0a4578n96 af1r2q0a4482n96OK af1r2q0a4578n96OK
+def af1r2q0a4386n288:Nat:=af1r2q0a4386n96+(af1r2q0a4482n192<<<0)
+theorem af1r2q0a4386n288OK:bitSeg 0 allFYJActual 1 2 4386 288=af1r2q0a4386n288:=joinAP 0 allFYJActual 1 2 4386 96 192 af1r2q0a4386n96 af1r2q0a4482n192 af1r2q0a4386n96OK af1r2q0a4482n192OK
+def af1r2q0a4770n164:Nat:=af1r2q0a4770n96+(af1r2q0a4866n68<<<0)
+theorem af1r2q0a4770n164OK:bitSeg 0 allFYJActual 1 2 4770 164=af1r2q0a4770n164:=joinAP 0 allFYJActual 1 2 4770 96 68 af1r2q0a4770n96 af1r2q0a4866n68 af1r2q0a4770n96OK af1r2q0a4866n68OK
+def af1r2q0a4674n260:Nat:=af1r2q0a4674n96+(af1r2q0a4770n164<<<0)
+theorem af1r2q0a4674n260OK:bitSeg 0 allFYJActual 1 2 4674 260=af1r2q0a4674n260:=joinAP 0 allFYJActual 1 2 4674 96 164 af1r2q0a4674n96 af1r2q0a4770n164 af1r2q0a4674n96OK af1r2q0a4770n164OK
+def af1r2q0a4386n548:Nat:=af1r2q0a4386n288+(af1r2q0a4674n260<<<0)
+theorem af1r2q0a4386n548OK:bitSeg 0 allFYJActual 1 2 4386 548=af1r2q0a4386n548:=joinAP 0 allFYJActual 1 2 4386 288 260 af1r2q0a4386n288 af1r2q0a4674n260 af1r2q0a4386n288OK af1r2q0a4674n260OK
+def af1r2q0a3906n1028:Nat:=af1r2q0a3906n480+(af1r2q0a4386n548<<<0)
+theorem af1r2q0a3906n1028OK:bitSeg 0 allFYJActual 1 2 3906 1028=af1r2q0a3906n1028:=joinAP 0 allFYJActual 1 2 3906 480 548 af1r2q0a3906n480 af1r2q0a4386n548 af1r2q0a3906n480OK af1r2q0a4386n548OK
+def af1r2q0a2850n2084:Nat:=af1r2q0a2850n1056+(af1r2q0a3906n1028<<<0)
+theorem af1r2q0a2850n2084OK:bitSeg 0 allFYJActual 1 2 2850 2084=af1r2q0a2850n2084:=joinAP 0 allFYJActual 1 2 2850 1056 1028 af1r2q0a2850n1056 af1r2q0a3906n1028 af1r2q0a2850n1056OK af1r2q0a3906n1028OK
+def af1r2q0a834n4100:Nat:=af1r2q0a834n2016+(af1r2q0a2850n2084<<<0)
+theorem af1r2q0a834n4100OK:bitSeg 0 allFYJActual 1 2 834 4100=af1r2q0a834n4100:=joinAP 0 allFYJActual 1 2 834 2016 2084 af1r2q0a834n2016 af1r2q0a2850n2084 af1r2q0a834n2016OK af1r2q0a2850n2084OK
+theorem ax1msa2:msa allFYJActual 1 2=massExt 1 2 af1r2q0a834n4100:=extendMass _ _ _ _ af1r2q0a834n4100OK
+def af1r3q0a834n192:Nat:=af1r3q0a834n96+(af1r3q0a930n96<<<0)
+theorem af1r3q0a834n192OK:bitSeg 0 allFYJActual 1 3 834 192=af1r3q0a834n192:=joinAP 0 allFYJActual 1 3 834 96 96 af1r3q0a834n96 af1r3q0a930n96 af1r3q0a834n96OK af1r3q0a930n96OK
+def af1r3q0a1122n192:Nat:=af1r3q0a1122n96+(af1r3q0a1218n96<<<0)
+theorem af1r3q0a1122n192OK:bitSeg 0 allFYJActual 1 3 1122 192=af1r3q0a1122n192:=joinAP 0 allFYJActual 1 3 1122 96 96 af1r3q0a1122n96 af1r3q0a1218n96 af1r3q0a1122n96OK af1r3q0a1218n96OK
+def af1r3q0a1026n288:Nat:=af1r3q0a1026n96+(af1r3q0a1122n192<<<0)
+theorem af1r3q0a1026n288OK:bitSeg 0 allFYJActual 1 3 1026 288=af1r3q0a1026n288:=joinAP 0 allFYJActual 1 3 1026 96 192 af1r3q0a1026n96 af1r3q0a1122n192 af1r3q0a1026n96OK af1r3q0a1122n192OK
+def af1r3q0a834n480:Nat:=af1r3q0a834n192+(af1r3q0a1026n288<<<0)
+theorem af1r3q0a834n480OK:bitSeg 0 allFYJActual 1 3 834 480=af1r3q0a834n480:=joinAP 0 allFYJActual 1 3 834 192 288 af1r3q0a834n192 af1r3q0a1026n288 af1r3q0a834n192OK af1r3q0a1026n288OK
+def af1r3q0a1314n192:Nat:=af1r3q0a1314n96+(af1r3q0a1410n96<<<0)
+theorem af1r3q0a1314n192OK:bitSeg 0 allFYJActual 1 3 1314 192=af1r3q0a1314n192:=joinAP 0 allFYJActual 1 3 1314 96 96 af1r3q0a1314n96 af1r3q0a1410n96 af1r3q0a1314n96OK af1r3q0a1410n96OK
+def af1r3q0a1602n192:Nat:=af1r3q0a1602n96+(af1r3q0a1698n96<<<0)
+theorem af1r3q0a1602n192OK:bitSeg 0 allFYJActual 1 3 1602 192=af1r3q0a1602n192:=joinAP 0 allFYJActual 1 3 1602 96 96 af1r3q0a1602n96 af1r3q0a1698n96 af1r3q0a1602n96OK af1r3q0a1698n96OK
+def af1r3q0a1506n288:Nat:=af1r3q0a1506n96+(af1r3q0a1602n192<<<0)
+theorem af1r3q0a1506n288OK:bitSeg 0 allFYJActual 1 3 1506 288=af1r3q0a1506n288:=joinAP 0 allFYJActual 1 3 1506 96 192 af1r3q0a1506n96 af1r3q0a1602n192 af1r3q0a1506n96OK af1r3q0a1602n192OK
+def af1r3q0a1314n480:Nat:=af1r3q0a1314n192+(af1r3q0a1506n288<<<0)
+theorem af1r3q0a1314n480OK:bitSeg 0 allFYJActual 1 3 1314 480=af1r3q0a1314n480:=joinAP 0 allFYJActual 1 3 1314 192 288 af1r3q0a1314n192 af1r3q0a1506n288 af1r3q0a1314n192OK af1r3q0a1506n288OK
+def af1r3q0a834n960:Nat:=af1r3q0a834n480+(af1r3q0a1314n480<<<0)
+theorem af1r3q0a834n960OK:bitSeg 0 allFYJActual 1 3 834 960=af1r3q0a834n960:=joinAP 0 allFYJActual 1 3 834 480 480 af1r3q0a834n480 af1r3q0a1314n480 af1r3q0a834n480OK af1r3q0a1314n480OK
+def af1r3q0a1794n192:Nat:=af1r3q0a1794n96+(af1r3q0a1890n96<<<0)
+theorem af1r3q0a1794n192OK:bitSeg 0 allFYJActual 1 3 1794 192=af1r3q0a1794n192:=joinAP 0 allFYJActual 1 3 1794 96 96 af1r3q0a1794n96 af1r3q0a1890n96 af1r3q0a1794n96OK af1r3q0a1890n96OK
+def af1r3q0a2082n192:Nat:=af1r3q0a2082n96+(af1r3q0a2178n96<<<0)
+theorem af1r3q0a2082n192OK:bitSeg 0 allFYJActual 1 3 2082 192=af1r3q0a2082n192:=joinAP 0 allFYJActual 1 3 2082 96 96 af1r3q0a2082n96 af1r3q0a2178n96 af1r3q0a2082n96OK af1r3q0a2178n96OK
+def af1r3q0a1986n288:Nat:=af1r3q0a1986n96+(af1r3q0a2082n192<<<0)
+theorem af1r3q0a1986n288OK:bitSeg 0 allFYJActual 1 3 1986 288=af1r3q0a1986n288:=joinAP 0 allFYJActual 1 3 1986 96 192 af1r3q0a1986n96 af1r3q0a2082n192 af1r3q0a1986n96OK af1r3q0a2082n192OK
+def af1r3q0a1794n480:Nat:=af1r3q0a1794n192+(af1r3q0a1986n288<<<0)
+theorem af1r3q0a1794n480OK:bitSeg 0 allFYJActual 1 3 1794 480=af1r3q0a1794n480:=joinAP 0 allFYJActual 1 3 1794 192 288 af1r3q0a1794n192 af1r3q0a1986n288 af1r3q0a1794n192OK af1r3q0a1986n288OK
+def af1r3q0a2370n192:Nat:=af1r3q0a2370n96+(af1r3q0a2466n96<<<0)
+theorem af1r3q0a2370n192OK:bitSeg 0 allFYJActual 1 3 2370 192=af1r3q0a2370n192:=joinAP 0 allFYJActual 1 3 2370 96 96 af1r3q0a2370n96 af1r3q0a2466n96 af1r3q0a2370n96OK af1r3q0a2466n96OK
+def af1r3q0a2274n288:Nat:=af1r3q0a2274n96+(af1r3q0a2370n192<<<0)
+theorem af1r3q0a2274n288OK:bitSeg 0 allFYJActual 1 3 2274 288=af1r3q0a2274n288:=joinAP 0 allFYJActual 1 3 2274 96 192 af1r3q0a2274n96 af1r3q0a2370n192 af1r3q0a2274n96OK af1r3q0a2370n192OK
+def af1r3q0a2658n192:Nat:=af1r3q0a2658n96+(af1r3q0a2754n96<<<0)
+theorem af1r3q0a2658n192OK:bitSeg 0 allFYJActual 1 3 2658 192=af1r3q0a2658n192:=joinAP 0 allFYJActual 1 3 2658 96 96 af1r3q0a2658n96 af1r3q0a2754n96 af1r3q0a2658n96OK af1r3q0a2754n96OK
+def af1r3q0a2562n288:Nat:=af1r3q0a2562n96+(af1r3q0a2658n192<<<0)
+theorem af1r3q0a2562n288OK:bitSeg 0 allFYJActual 1 3 2562 288=af1r3q0a2562n288:=joinAP 0 allFYJActual 1 3 2562 96 192 af1r3q0a2562n96 af1r3q0a2658n192 af1r3q0a2562n96OK af1r3q0a2658n192OK
+def af1r3q0a2274n576:Nat:=af1r3q0a2274n288+(af1r3q0a2562n288<<<0)
+theorem af1r3q0a2274n576OK:bitSeg 0 allFYJActual 1 3 2274 576=af1r3q0a2274n576:=joinAP 0 allFYJActual 1 3 2274 288 288 af1r3q0a2274n288 af1r3q0a2562n288 af1r3q0a2274n288OK af1r3q0a2562n288OK
+def af1r3q0a1794n1056:Nat:=af1r3q0a1794n480+(af1r3q0a2274n576<<<0)
+theorem af1r3q0a1794n1056OK:bitSeg 0 allFYJActual 1 3 1794 1056=af1r3q0a1794n1056:=joinAP 0 allFYJActual 1 3 1794 480 576 af1r3q0a1794n480 af1r3q0a2274n576 af1r3q0a1794n480OK af1r3q0a2274n576OK
+def af1r3q0a834n2016:Nat:=af1r3q0a834n960+(af1r3q0a1794n1056<<<0)
+theorem af1r3q0a834n2016OK:bitSeg 0 allFYJActual 1 3 834 2016=af1r3q0a834n2016:=joinAP 0 allFYJActual 1 3 834 960 1056 af1r3q0a834n960 af1r3q0a1794n1056 af1r3q0a834n960OK af1r3q0a1794n1056OK
+def af1r3q0a2850n192:Nat:=af1r3q0a2850n96+(af1r3q0a2946n96<<<0)
+theorem af1r3q0a2850n192OK:bitSeg 0 allFYJActual 1 3 2850 192=af1r3q0a2850n192:=joinAP 0 allFYJActual 1 3 2850 96 96 af1r3q0a2850n96 af1r3q0a2946n96 af1r3q0a2850n96OK af1r3q0a2946n96OK
+def af1r3q0a3138n192:Nat:=af1r3q0a3138n96+(af1r3q0a3234n96<<<0)
+theorem af1r3q0a3138n192OK:bitSeg 0 allFYJActual 1 3 3138 192=af1r3q0a3138n192:=joinAP 0 allFYJActual 1 3 3138 96 96 af1r3q0a3138n96 af1r3q0a3234n96 af1r3q0a3138n96OK af1r3q0a3234n96OK
+def af1r3q0a3042n288:Nat:=af1r3q0a3042n96+(af1r3q0a3138n192<<<0)
+theorem af1r3q0a3042n288OK:bitSeg 0 allFYJActual 1 3 3042 288=af1r3q0a3042n288:=joinAP 0 allFYJActual 1 3 3042 96 192 af1r3q0a3042n96 af1r3q0a3138n192 af1r3q0a3042n96OK af1r3q0a3138n192OK
+def af1r3q0a2850n480:Nat:=af1r3q0a2850n192+(af1r3q0a3042n288<<<0)
+theorem af1r3q0a2850n480OK:bitSeg 0 allFYJActual 1 3 2850 480=af1r3q0a2850n480:=joinAP 0 allFYJActual 1 3 2850 192 288 af1r3q0a2850n192 af1r3q0a3042n288 af1r3q0a2850n192OK af1r3q0a3042n288OK
+def af1r3q0a3426n192:Nat:=af1r3q0a3426n96+(af1r3q0a3522n96<<<0)
+theorem af1r3q0a3426n192OK:bitSeg 0 allFYJActual 1 3 3426 192=af1r3q0a3426n192:=joinAP 0 allFYJActual 1 3 3426 96 96 af1r3q0a3426n96 af1r3q0a3522n96 af1r3q0a3426n96OK af1r3q0a3522n96OK
+def af1r3q0a3330n288:Nat:=af1r3q0a3330n96+(af1r3q0a3426n192<<<0)
+theorem af1r3q0a3330n288OK:bitSeg 0 allFYJActual 1 3 3330 288=af1r3q0a3330n288:=joinAP 0 allFYJActual 1 3 3330 96 192 af1r3q0a3330n96 af1r3q0a3426n192 af1r3q0a3330n96OK af1r3q0a3426n192OK
+def af1r3q0a3714n192:Nat:=af1r3q0a3714n96+(af1r3q0a3810n96<<<0)
+theorem af1r3q0a3714n192OK:bitSeg 0 allFYJActual 1 3 3714 192=af1r3q0a3714n192:=joinAP 0 allFYJActual 1 3 3714 96 96 af1r3q0a3714n96 af1r3q0a3810n96 af1r3q0a3714n96OK af1r3q0a3810n96OK
+def af1r3q0a3618n288:Nat:=af1r3q0a3618n96+(af1r3q0a3714n192<<<0)
+theorem af1r3q0a3618n288OK:bitSeg 0 allFYJActual 1 3 3618 288=af1r3q0a3618n288:=joinAP 0 allFYJActual 1 3 3618 96 192 af1r3q0a3618n96 af1r3q0a3714n192 af1r3q0a3618n96OK af1r3q0a3714n192OK
+def af1r3q0a3330n576:Nat:=af1r3q0a3330n288+(af1r3q0a3618n288<<<0)
+theorem af1r3q0a3330n576OK:bitSeg 0 allFYJActual 1 3 3330 576=af1r3q0a3330n576:=joinAP 0 allFYJActual 1 3 3330 288 288 af1r3q0a3330n288 af1r3q0a3618n288 af1r3q0a3330n288OK af1r3q0a3618n288OK
+def af1r3q0a2850n1056:Nat:=af1r3q0a2850n480+(af1r3q0a3330n576<<<0)
+theorem af1r3q0a2850n1056OK:bitSeg 0 allFYJActual 1 3 2850 1056=af1r3q0a2850n1056:=joinAP 0 allFYJActual 1 3 2850 480 576 af1r3q0a2850n480 af1r3q0a3330n576 af1r3q0a2850n480OK af1r3q0a3330n576OK
+def af1r3q0a3906n192:Nat:=af1r3q0a3906n96+(af1r3q0a4002n96<<<0)
+theorem af1r3q0a3906n192OK:bitSeg 0 allFYJActual 1 3 3906 192=af1r3q0a3906n192:=joinAP 0 allFYJActual 1 3 3906 96 96 af1r3q0a3906n96 af1r3q0a4002n96 af1r3q0a3906n96OK af1r3q0a4002n96OK
+def af1r3q0a4194n192:Nat:=af1r3q0a4194n96+(af1r3q0a4290n96<<<0)
+theorem af1r3q0a4194n192OK:bitSeg 0 allFYJActual 1 3 4194 192=af1r3q0a4194n192:=joinAP 0 allFYJActual 1 3 4194 96 96 af1r3q0a4194n96 af1r3q0a4290n96 af1r3q0a4194n96OK af1r3q0a4290n96OK
+def af1r3q0a4098n288:Nat:=af1r3q0a4098n96+(af1r3q0a4194n192<<<0)
+theorem af1r3q0a4098n288OK:bitSeg 0 allFYJActual 1 3 4098 288=af1r3q0a4098n288:=joinAP 0 allFYJActual 1 3 4098 96 192 af1r3q0a4098n96 af1r3q0a4194n192 af1r3q0a4098n96OK af1r3q0a4194n192OK
+def af1r3q0a3906n480:Nat:=af1r3q0a3906n192+(af1r3q0a4098n288<<<0)
+theorem af1r3q0a3906n480OK:bitSeg 0 allFYJActual 1 3 3906 480=af1r3q0a3906n480:=joinAP 0 allFYJActual 1 3 3906 192 288 af1r3q0a3906n192 af1r3q0a4098n288 af1r3q0a3906n192OK af1r3q0a4098n288OK
+def af1r3q0a4482n192:Nat:=af1r3q0a4482n96+(af1r3q0a4578n96<<<0)
+theorem af1r3q0a4482n192OK:bitSeg 0 allFYJActual 1 3 4482 192=af1r3q0a4482n192:=joinAP 0 allFYJActual 1 3 4482 96 96 af1r3q0a4482n96 af1r3q0a4578n96 af1r3q0a4482n96OK af1r3q0a4578n96OK
+def af1r3q0a4386n288:Nat:=af1r3q0a4386n96+(af1r3q0a4482n192<<<0)
+theorem af1r3q0a4386n288OK:bitSeg 0 allFYJActual 1 3 4386 288=af1r3q0a4386n288:=joinAP 0 allFYJActual 1 3 4386 96 192 af1r3q0a4386n96 af1r3q0a4482n192 af1r3q0a4386n96OK af1r3q0a4482n192OK
+def af1r3q0a4770n164:Nat:=af1r3q0a4770n96+(af1r3q0a4866n68<<<0)
+theorem af1r3q0a4770n164OK:bitSeg 0 allFYJActual 1 3 4770 164=af1r3q0a4770n164:=joinAP 0 allFYJActual 1 3 4770 96 68 af1r3q0a4770n96 af1r3q0a4866n68 af1r3q0a4770n96OK af1r3q0a4866n68OK
+def af1r3q0a4674n260:Nat:=af1r3q0a4674n96+(af1r3q0a4770n164<<<0)
+theorem af1r3q0a4674n260OK:bitSeg 0 allFYJActual 1 3 4674 260=af1r3q0a4674n260:=joinAP 0 allFYJActual 1 3 4674 96 164 af1r3q0a4674n96 af1r3q0a4770n164 af1r3q0a4674n96OK af1r3q0a4770n164OK
+def af1r3q0a4386n548:Nat:=af1r3q0a4386n288+(af1r3q0a4674n260<<<0)
+theorem af1r3q0a4386n548OK:bitSeg 0 allFYJActual 1 3 4386 548=af1r3q0a4386n548:=joinAP 0 allFYJActual 1 3 4386 288 260 af1r3q0a4386n288 af1r3q0a4674n260 af1r3q0a4386n288OK af1r3q0a4674n260OK
+def af1r3q0a3906n1028:Nat:=af1r3q0a3906n480+(af1r3q0a4386n548<<<0)
+theorem af1r3q0a3906n1028OK:bitSeg 0 allFYJActual 1 3 3906 1028=af1r3q0a3906n1028:=joinAP 0 allFYJActual 1 3 3906 480 548 af1r3q0a3906n480 af1r3q0a4386n548 af1r3q0a3906n480OK af1r3q0a4386n548OK
+def af1r3q0a2850n2084:Nat:=af1r3q0a2850n1056+(af1r3q0a3906n1028<<<0)
+theorem af1r3q0a2850n2084OK:bitSeg 0 allFYJActual 1 3 2850 2084=af1r3q0a2850n2084:=joinAP 0 allFYJActual 1 3 2850 1056 1028 af1r3q0a2850n1056 af1r3q0a3906n1028 af1r3q0a2850n1056OK af1r3q0a3906n1028OK
+def af1r3q0a834n4100:Nat:=af1r3q0a834n2016+(af1r3q0a2850n2084<<<0)
+theorem af1r3q0a834n4100OK:bitSeg 0 allFYJActual 1 3 834 4100=af1r3q0a834n4100:=joinAP 0 allFYJActual 1 3 834 2016 2084 af1r3q0a834n2016 af1r3q0a2850n2084 af1r3q0a834n2016OK af1r3q0a2850n2084OK
+theorem ax1msa3:msa allFYJActual 1 3=massExt 1 3 af1r3q0a834n4100:=extendMass _ _ _ _ af1r3q0a834n4100OK
+def af1r0q200a834n192:Nat:=af1r0q200a834n96+(af1r0q200a930n96<<<19200)
+theorem af1r0q200a834n192OK:bitSeg 200 allFYJActual 1 0 834 192=af1r0q200a834n192:=joinAP 200 allFYJActual 1 0 834 96 96 af1r0q200a834n96 af1r0q200a930n96 af1r0q200a834n96OK af1r0q200a930n96OK
+def af1r0q200a1122n192:Nat:=af1r0q200a1122n96+(af1r0q200a1218n96<<<19200)
+theorem af1r0q200a1122n192OK:bitSeg 200 allFYJActual 1 0 1122 192=af1r0q200a1122n192:=joinAP 200 allFYJActual 1 0 1122 96 96 af1r0q200a1122n96 af1r0q200a1218n96 af1r0q200a1122n96OK af1r0q200a1218n96OK
+def af1r0q200a1026n288:Nat:=af1r0q200a1026n96+(af1r0q200a1122n192<<<19200)
+theorem af1r0q200a1026n288OK:bitSeg 200 allFYJActual 1 0 1026 288=af1r0q200a1026n288:=joinAP 200 allFYJActual 1 0 1026 96 192 af1r0q200a1026n96 af1r0q200a1122n192 af1r0q200a1026n96OK af1r0q200a1122n192OK
+def af1r0q200a834n480:Nat:=af1r0q200a834n192+(af1r0q200a1026n288<<<38400)
+theorem af1r0q200a834n480OK:bitSeg 200 allFYJActual 1 0 834 480=af1r0q200a834n480:=joinAP 200 allFYJActual 1 0 834 192 288 af1r0q200a834n192 af1r0q200a1026n288 af1r0q200a834n192OK af1r0q200a1026n288OK
+def af1r0q200a1314n192:Nat:=af1r0q200a1314n96+(af1r0q200a1410n96<<<19200)
+theorem af1r0q200a1314n192OK:bitSeg 200 allFYJActual 1 0 1314 192=af1r0q200a1314n192:=joinAP 200 allFYJActual 1 0 1314 96 96 af1r0q200a1314n96 af1r0q200a1410n96 af1r0q200a1314n96OK af1r0q200a1410n96OK
+def af1r0q200a1602n192:Nat:=af1r0q200a1602n96+(af1r0q200a1698n96<<<19200)
+theorem af1r0q200a1602n192OK:bitSeg 200 allFYJActual 1 0 1602 192=af1r0q200a1602n192:=joinAP 200 allFYJActual 1 0 1602 96 96 af1r0q200a1602n96 af1r0q200a1698n96 af1r0q200a1602n96OK af1r0q200a1698n96OK
+def af1r0q200a1506n288:Nat:=af1r0q200a1506n96+(af1r0q200a1602n192<<<19200)
+theorem af1r0q200a1506n288OK:bitSeg 200 allFYJActual 1 0 1506 288=af1r0q200a1506n288:=joinAP 200 allFYJActual 1 0 1506 96 192 af1r0q200a1506n96 af1r0q200a1602n192 af1r0q200a1506n96OK af1r0q200a1602n192OK
+def af1r0q200a1314n480:Nat:=af1r0q200a1314n192+(af1r0q200a1506n288<<<38400)
+theorem af1r0q200a1314n480OK:bitSeg 200 allFYJActual 1 0 1314 480=af1r0q200a1314n480:=joinAP 200 allFYJActual 1 0 1314 192 288 af1r0q200a1314n192 af1r0q200a1506n288 af1r0q200a1314n192OK af1r0q200a1506n288OK
+def af1r0q200a834n960:Nat:=af1r0q200a834n480+(af1r0q200a1314n480<<<96000)
+theorem af1r0q200a834n960OK:bitSeg 200 allFYJActual 1 0 834 960=af1r0q200a834n960:=joinAP 200 allFYJActual 1 0 834 480 480 af1r0q200a834n480 af1r0q200a1314n480 af1r0q200a834n480OK af1r0q200a1314n480OK
+def af1r0q200a1794n192:Nat:=af1r0q200a1794n96+(af1r0q200a1890n96<<<19200)
+theorem af1r0q200a1794n192OK:bitSeg 200 allFYJActual 1 0 1794 192=af1r0q200a1794n192:=joinAP 200 allFYJActual 1 0 1794 96 96 af1r0q200a1794n96 af1r0q200a1890n96 af1r0q200a1794n96OK af1r0q200a1890n96OK
+def af1r0q200a2082n192:Nat:=af1r0q200a2082n96+(af1r0q200a2178n96<<<19200)
+theorem af1r0q200a2082n192OK:bitSeg 200 allFYJActual 1 0 2082 192=af1r0q200a2082n192:=joinAP 200 allFYJActual 1 0 2082 96 96 af1r0q200a2082n96 af1r0q200a2178n96 af1r0q200a2082n96OK af1r0q200a2178n96OK
+def af1r0q200a1986n288:Nat:=af1r0q200a1986n96+(af1r0q200a2082n192<<<19200)
+theorem af1r0q200a1986n288OK:bitSeg 200 allFYJActual 1 0 1986 288=af1r0q200a1986n288:=joinAP 200 allFYJActual 1 0 1986 96 192 af1r0q200a1986n96 af1r0q200a2082n192 af1r0q200a1986n96OK af1r0q200a2082n192OK
+def af1r0q200a1794n480:Nat:=af1r0q200a1794n192+(af1r0q200a1986n288<<<38400)
+theorem af1r0q200a1794n480OK:bitSeg 200 allFYJActual 1 0 1794 480=af1r0q200a1794n480:=joinAP 200 allFYJActual 1 0 1794 192 288 af1r0q200a1794n192 af1r0q200a1986n288 af1r0q200a1794n192OK af1r0q200a1986n288OK
+def af1r0q200a2370n192:Nat:=af1r0q200a2370n96+(af1r0q200a2466n96<<<19200)
+theorem af1r0q200a2370n192OK:bitSeg 200 allFYJActual 1 0 2370 192=af1r0q200a2370n192:=joinAP 200 allFYJActual 1 0 2370 96 96 af1r0q200a2370n96 af1r0q200a2466n96 af1r0q200a2370n96OK af1r0q200a2466n96OK
+def af1r0q200a2274n288:Nat:=af1r0q200a2274n96+(af1r0q200a2370n192<<<19200)
+theorem af1r0q200a2274n288OK:bitSeg 200 allFYJActual 1 0 2274 288=af1r0q200a2274n288:=joinAP 200 allFYJActual 1 0 2274 96 192 af1r0q200a2274n96 af1r0q200a2370n192 af1r0q200a2274n96OK af1r0q200a2370n192OK
+def af1r0q200a2658n192:Nat:=af1r0q200a2658n96+(af1r0q200a2754n96<<<19200)
+theorem af1r0q200a2658n192OK:bitSeg 200 allFYJActual 1 0 2658 192=af1r0q200a2658n192:=joinAP 200 allFYJActual 1 0 2658 96 96 af1r0q200a2658n96 af1r0q200a2754n96 af1r0q200a2658n96OK af1r0q200a2754n96OK
+def af1r0q200a2562n288:Nat:=af1r0q200a2562n96+(af1r0q200a2658n192<<<19200)
+theorem af1r0q200a2562n288OK:bitSeg 200 allFYJActual 1 0 2562 288=af1r0q200a2562n288:=joinAP 200 allFYJActual 1 0 2562 96 192 af1r0q200a2562n96 af1r0q200a2658n192 af1r0q200a2562n96OK af1r0q200a2658n192OK
+def af1r0q200a2274n576:Nat:=af1r0q200a2274n288+(af1r0q200a2562n288<<<57600)
+theorem af1r0q200a2274n576OK:bitSeg 200 allFYJActual 1 0 2274 576=af1r0q200a2274n576:=joinAP 200 allFYJActual 1 0 2274 288 288 af1r0q200a2274n288 af1r0q200a2562n288 af1r0q200a2274n288OK af1r0q200a2562n288OK
+def af1r0q200a1794n1056:Nat:=af1r0q200a1794n480+(af1r0q200a2274n576<<<96000)
+theorem af1r0q200a1794n1056OK:bitSeg 200 allFYJActual 1 0 1794 1056=af1r0q200a1794n1056:=joinAP 200 allFYJActual 1 0 1794 480 576 af1r0q200a1794n480 af1r0q200a2274n576 af1r0q200a1794n480OK af1r0q200a2274n576OK
+def af1r0q200a834n2016:Nat:=af1r0q200a834n960+(af1r0q200a1794n1056<<<192000)
+theorem af1r0q200a834n2016OK:bitSeg 200 allFYJActual 1 0 834 2016=af1r0q200a834n2016:=joinAP 200 allFYJActual 1 0 834 960 1056 af1r0q200a834n960 af1r0q200a1794n1056 af1r0q200a834n960OK af1r0q200a1794n1056OK
+def af1r0q200a2850n192:Nat:=af1r0q200a2850n96+(af1r0q200a2946n96<<<19200)
+theorem af1r0q200a2850n192OK:bitSeg 200 allFYJActual 1 0 2850 192=af1r0q200a2850n192:=joinAP 200 allFYJActual 1 0 2850 96 96 af1r0q200a2850n96 af1r0q200a2946n96 af1r0q200a2850n96OK af1r0q200a2946n96OK
+def af1r0q200a3138n192:Nat:=af1r0q200a3138n96+(af1r0q200a3234n96<<<19200)
+theorem af1r0q200a3138n192OK:bitSeg 200 allFYJActual 1 0 3138 192=af1r0q200a3138n192:=joinAP 200 allFYJActual 1 0 3138 96 96 af1r0q200a3138n96 af1r0q200a3234n96 af1r0q200a3138n96OK af1r0q200a3234n96OK
+def af1r0q200a3042n288:Nat:=af1r0q200a3042n96+(af1r0q200a3138n192<<<19200)
+theorem af1r0q200a3042n288OK:bitSeg 200 allFYJActual 1 0 3042 288=af1r0q200a3042n288:=joinAP 200 allFYJActual 1 0 3042 96 192 af1r0q200a3042n96 af1r0q200a3138n192 af1r0q200a3042n96OK af1r0q200a3138n192OK
+def af1r0q200a2850n480:Nat:=af1r0q200a2850n192+(af1r0q200a3042n288<<<38400)
+theorem af1r0q200a2850n480OK:bitSeg 200 allFYJActual 1 0 2850 480=af1r0q200a2850n480:=joinAP 200 allFYJActual 1 0 2850 192 288 af1r0q200a2850n192 af1r0q200a3042n288 af1r0q200a2850n192OK af1r0q200a3042n288OK
+def af1r0q200a3426n192:Nat:=af1r0q200a3426n96+(af1r0q200a3522n96<<<19200)
+theorem af1r0q200a3426n192OK:bitSeg 200 allFYJActual 1 0 3426 192=af1r0q200a3426n192:=joinAP 200 allFYJActual 1 0 3426 96 96 af1r0q200a3426n96 af1r0q200a3522n96 af1r0q200a3426n96OK af1r0q200a3522n96OK
+def af1r0q200a3330n288:Nat:=af1r0q200a3330n96+(af1r0q200a3426n192<<<19200)
+theorem af1r0q200a3330n288OK:bitSeg 200 allFYJActual 1 0 3330 288=af1r0q200a3330n288:=joinAP 200 allFYJActual 1 0 3330 96 192 af1r0q200a3330n96 af1r0q200a3426n192 af1r0q200a3330n96OK af1r0q200a3426n192OK
+def af1r0q200a3714n192:Nat:=af1r0q200a3714n96+(af1r0q200a3810n96<<<19200)
+theorem af1r0q200a3714n192OK:bitSeg 200 allFYJActual 1 0 3714 192=af1r0q200a3714n192:=joinAP 200 allFYJActual 1 0 3714 96 96 af1r0q200a3714n96 af1r0q200a3810n96 af1r0q200a3714n96OK af1r0q200a3810n96OK
+def af1r0q200a3618n288:Nat:=af1r0q200a3618n96+(af1r0q200a3714n192<<<19200)
+theorem af1r0q200a3618n288OK:bitSeg 200 allFYJActual 1 0 3618 288=af1r0q200a3618n288:=joinAP 200 allFYJActual 1 0 3618 96 192 af1r0q200a3618n96 af1r0q200a3714n192 af1r0q200a3618n96OK af1r0q200a3714n192OK
+def af1r0q200a3330n576:Nat:=af1r0q200a3330n288+(af1r0q200a3618n288<<<57600)
+theorem af1r0q200a3330n576OK:bitSeg 200 allFYJActual 1 0 3330 576=af1r0q200a3330n576:=joinAP 200 allFYJActual 1 0 3330 288 288 af1r0q200a3330n288 af1r0q200a3618n288 af1r0q200a3330n288OK af1r0q200a3618n288OK
+def af1r0q200a2850n1056:Nat:=af1r0q200a2850n480+(af1r0q200a3330n576<<<96000)
+theorem af1r0q200a2850n1056OK:bitSeg 200 allFYJActual 1 0 2850 1056=af1r0q200a2850n1056:=joinAP 200 allFYJActual 1 0 2850 480 576 af1r0q200a2850n480 af1r0q200a3330n576 af1r0q200a2850n480OK af1r0q200a3330n576OK
+def af1r0q200a3906n192:Nat:=af1r0q200a3906n96+(af1r0q200a4002n96<<<19200)
+theorem af1r0q200a3906n192OK:bitSeg 200 allFYJActual 1 0 3906 192=af1r0q200a3906n192:=joinAP 200 allFYJActual 1 0 3906 96 96 af1r0q200a3906n96 af1r0q200a4002n96 af1r0q200a3906n96OK af1r0q200a4002n96OK
+def af1r0q200a4194n192:Nat:=af1r0q200a4194n96+(af1r0q200a4290n96<<<19200)
+theorem af1r0q200a4194n192OK:bitSeg 200 allFYJActual 1 0 4194 192=af1r0q200a4194n192:=joinAP 200 allFYJActual 1 0 4194 96 96 af1r0q200a4194n96 af1r0q200a4290n96 af1r0q200a4194n96OK af1r0q200a4290n96OK
+def af1r0q200a4098n288:Nat:=af1r0q200a4098n96+(af1r0q200a4194n192<<<19200)
+theorem af1r0q200a4098n288OK:bitSeg 200 allFYJActual 1 0 4098 288=af1r0q200a4098n288:=joinAP 200 allFYJActual 1 0 4098 96 192 af1r0q200a4098n96 af1r0q200a4194n192 af1r0q200a4098n96OK af1r0q200a4194n192OK
+def af1r0q200a3906n480:Nat:=af1r0q200a3906n192+(af1r0q200a4098n288<<<38400)
+theorem af1r0q200a3906n480OK:bitSeg 200 allFYJActual 1 0 3906 480=af1r0q200a3906n480:=joinAP 200 allFYJActual 1 0 3906 192 288 af1r0q200a3906n192 af1r0q200a4098n288 af1r0q200a3906n192OK af1r0q200a4098n288OK
+def af1r0q200a4482n192:Nat:=af1r0q200a4482n96+(af1r0q200a4578n96<<<19200)
+theorem af1r0q200a4482n192OK:bitSeg 200 allFYJActual 1 0 4482 192=af1r0q200a4482n192:=joinAP 200 allFYJActual 1 0 4482 96 96 af1r0q200a4482n96 af1r0q200a4578n96 af1r0q200a4482n96OK af1r0q200a4578n96OK
+def af1r0q200a4386n288:Nat:=af1r0q200a4386n96+(af1r0q200a4482n192<<<19200)
+theorem af1r0q200a4386n288OK:bitSeg 200 allFYJActual 1 0 4386 288=af1r0q200a4386n288:=joinAP 200 allFYJActual 1 0 4386 96 192 af1r0q200a4386n96 af1r0q200a4482n192 af1r0q200a4386n96OK af1r0q200a4482n192OK
+def af1r0q200a4770n164:Nat:=af1r0q200a4770n96+(af1r0q200a4866n68<<<19200)
+theorem af1r0q200a4770n164OK:bitSeg 200 allFYJActual 1 0 4770 164=af1r0q200a4770n164:=joinAP 200 allFYJActual 1 0 4770 96 68 af1r0q200a4770n96 af1r0q200a4866n68 af1r0q200a4770n96OK af1r0q200a4866n68OK
+def af1r0q200a4674n260:Nat:=af1r0q200a4674n96+(af1r0q200a4770n164<<<19200)
+theorem af1r0q200a4674n260OK:bitSeg 200 allFYJActual 1 0 4674 260=af1r0q200a4674n260:=joinAP 200 allFYJActual 1 0 4674 96 164 af1r0q200a4674n96 af1r0q200a4770n164 af1r0q200a4674n96OK af1r0q200a4770n164OK
+def af1r0q200a4386n548:Nat:=af1r0q200a4386n288+(af1r0q200a4674n260<<<57600)
+theorem af1r0q200a4386n548OK:bitSeg 200 allFYJActual 1 0 4386 548=af1r0q200a4386n548:=joinAP 200 allFYJActual 1 0 4386 288 260 af1r0q200a4386n288 af1r0q200a4674n260 af1r0q200a4386n288OK af1r0q200a4674n260OK
+def af1r0q200a3906n1028:Nat:=af1r0q200a3906n480+(af1r0q200a4386n548<<<96000)
+theorem af1r0q200a3906n1028OK:bitSeg 200 allFYJActual 1 0 3906 1028=af1r0q200a3906n1028:=joinAP 200 allFYJActual 1 0 3906 480 548 af1r0q200a3906n480 af1r0q200a4386n548 af1r0q200a3906n480OK af1r0q200a4386n548OK
+def af1r0q200a2850n2084:Nat:=af1r0q200a2850n1056+(af1r0q200a3906n1028<<<211200)
+theorem af1r0q200a2850n2084OK:bitSeg 200 allFYJActual 1 0 2850 2084=af1r0q200a2850n2084:=joinAP 200 allFYJActual 1 0 2850 1056 1028 af1r0q200a2850n1056 af1r0q200a3906n1028 af1r0q200a2850n1056OK af1r0q200a3906n1028OK
+def af1r0q200a834n4100:Nat:=af1r0q200a834n2016+(af1r0q200a2850n2084<<<403200)
+theorem af1r0q200a834n4100OK:bitSeg 200 allFYJActual 1 0 834 4100=af1r0q200a834n4100:=joinAP 200 allFYJActual 1 0 834 2016 2084 af1r0q200a834n2016 af1r0q200a2850n2084 af1r0q200a834n2016OK af1r0q200a2850n2084OK
+theorem ax1pka0:pka allFYJActual 1 0=packedExt 1 0 af1r0q200a834n4100:=extendPack _ _ _ _ af1r0q200a834n4100OK
+def af1r1q200a834n192:Nat:=af1r1q200a834n96+(af1r1q200a930n96<<<19200)
+theorem af1r1q200a834n192OK:bitSeg 200 allFYJActual 1 1 834 192=af1r1q200a834n192:=joinAP 200 allFYJActual 1 1 834 96 96 af1r1q200a834n96 af1r1q200a930n96 af1r1q200a834n96OK af1r1q200a930n96OK
+def af1r1q200a1122n192:Nat:=af1r1q200a1122n96+(af1r1q200a1218n96<<<19200)
+theorem af1r1q200a1122n192OK:bitSeg 200 allFYJActual 1 1 1122 192=af1r1q200a1122n192:=joinAP 200 allFYJActual 1 1 1122 96 96 af1r1q200a1122n96 af1r1q200a1218n96 af1r1q200a1122n96OK af1r1q200a1218n96OK
+def af1r1q200a1026n288:Nat:=af1r1q200a1026n96+(af1r1q200a1122n192<<<19200)
+theorem af1r1q200a1026n288OK:bitSeg 200 allFYJActual 1 1 1026 288=af1r1q200a1026n288:=joinAP 200 allFYJActual 1 1 1026 96 192 af1r1q200a1026n96 af1r1q200a1122n192 af1r1q200a1026n96OK af1r1q200a1122n192OK
+def af1r1q200a834n480:Nat:=af1r1q200a834n192+(af1r1q200a1026n288<<<38400)
+theorem af1r1q200a834n480OK:bitSeg 200 allFYJActual 1 1 834 480=af1r1q200a834n480:=joinAP 200 allFYJActual 1 1 834 192 288 af1r1q200a834n192 af1r1q200a1026n288 af1r1q200a834n192OK af1r1q200a1026n288OK
+def af1r1q200a1314n192:Nat:=af1r1q200a1314n96+(af1r1q200a1410n96<<<19200)
+theorem af1r1q200a1314n192OK:bitSeg 200 allFYJActual 1 1 1314 192=af1r1q200a1314n192:=joinAP 200 allFYJActual 1 1 1314 96 96 af1r1q200a1314n96 af1r1q200a1410n96 af1r1q200a1314n96OK af1r1q200a1410n96OK
+def af1r1q200a1602n192:Nat:=af1r1q200a1602n96+(af1r1q200a1698n96<<<19200)
+theorem af1r1q200a1602n192OK:bitSeg 200 allFYJActual 1 1 1602 192=af1r1q200a1602n192:=joinAP 200 allFYJActual 1 1 1602 96 96 af1r1q200a1602n96 af1r1q200a1698n96 af1r1q200a1602n96OK af1r1q200a1698n96OK
+def af1r1q200a1506n288:Nat:=af1r1q200a1506n96+(af1r1q200a1602n192<<<19200)
+theorem af1r1q200a1506n288OK:bitSeg 200 allFYJActual 1 1 1506 288=af1r1q200a1506n288:=joinAP 200 allFYJActual 1 1 1506 96 192 af1r1q200a1506n96 af1r1q200a1602n192 af1r1q200a1506n96OK af1r1q200a1602n192OK
+def af1r1q200a1314n480:Nat:=af1r1q200a1314n192+(af1r1q200a1506n288<<<38400)
+theorem af1r1q200a1314n480OK:bitSeg 200 allFYJActual 1 1 1314 480=af1r1q200a1314n480:=joinAP 200 allFYJActual 1 1 1314 192 288 af1r1q200a1314n192 af1r1q200a1506n288 af1r1q200a1314n192OK af1r1q200a1506n288OK
+def af1r1q200a834n960:Nat:=af1r1q200a834n480+(af1r1q200a1314n480<<<96000)
+theorem af1r1q200a834n960OK:bitSeg 200 allFYJActual 1 1 834 960=af1r1q200a834n960:=joinAP 200 allFYJActual 1 1 834 480 480 af1r1q200a834n480 af1r1q200a1314n480 af1r1q200a834n480OK af1r1q200a1314n480OK
+def af1r1q200a1794n192:Nat:=af1r1q200a1794n96+(af1r1q200a1890n96<<<19200)
+theorem af1r1q200a1794n192OK:bitSeg 200 allFYJActual 1 1 1794 192=af1r1q200a1794n192:=joinAP 200 allFYJActual 1 1 1794 96 96 af1r1q200a1794n96 af1r1q200a1890n96 af1r1q200a1794n96OK af1r1q200a1890n96OK
+def af1r1q200a2082n192:Nat:=af1r1q200a2082n96+(af1r1q200a2178n96<<<19200)
+theorem af1r1q200a2082n192OK:bitSeg 200 allFYJActual 1 1 2082 192=af1r1q200a2082n192:=joinAP 200 allFYJActual 1 1 2082 96 96 af1r1q200a2082n96 af1r1q200a2178n96 af1r1q200a2082n96OK af1r1q200a2178n96OK
+def af1r1q200a1986n288:Nat:=af1r1q200a1986n96+(af1r1q200a2082n192<<<19200)
+theorem af1r1q200a1986n288OK:bitSeg 200 allFYJActual 1 1 1986 288=af1r1q200a1986n288:=joinAP 200 allFYJActual 1 1 1986 96 192 af1r1q200a1986n96 af1r1q200a2082n192 af1r1q200a1986n96OK af1r1q200a2082n192OK
+def af1r1q200a1794n480:Nat:=af1r1q200a1794n192+(af1r1q200a1986n288<<<38400)
+theorem af1r1q200a1794n480OK:bitSeg 200 allFYJActual 1 1 1794 480=af1r1q200a1794n480:=joinAP 200 allFYJActual 1 1 1794 192 288 af1r1q200a1794n192 af1r1q200a1986n288 af1r1q200a1794n192OK af1r1q200a1986n288OK
+def af1r1q200a2370n192:Nat:=af1r1q200a2370n96+(af1r1q200a2466n96<<<19200)
+theorem af1r1q200a2370n192OK:bitSeg 200 allFYJActual 1 1 2370 192=af1r1q200a2370n192:=joinAP 200 allFYJActual 1 1 2370 96 96 af1r1q200a2370n96 af1r1q200a2466n96 af1r1q200a2370n96OK af1r1q200a2466n96OK
+def af1r1q200a2274n288:Nat:=af1r1q200a2274n96+(af1r1q200a2370n192<<<19200)
+theorem af1r1q200a2274n288OK:bitSeg 200 allFYJActual 1 1 2274 288=af1r1q200a2274n288:=joinAP 200 allFYJActual 1 1 2274 96 192 af1r1q200a2274n96 af1r1q200a2370n192 af1r1q200a2274n96OK af1r1q200a2370n192OK
+def af1r1q200a2658n192:Nat:=af1r1q200a2658n96+(af1r1q200a2754n96<<<19200)
+theorem af1r1q200a2658n192OK:bitSeg 200 allFYJActual 1 1 2658 192=af1r1q200a2658n192:=joinAP 200 allFYJActual 1 1 2658 96 96 af1r1q200a2658n96 af1r1q200a2754n96 af1r1q200a2658n96OK af1r1q200a2754n96OK
+def af1r1q200a2562n288:Nat:=af1r1q200a2562n96+(af1r1q200a2658n192<<<19200)
+theorem af1r1q200a2562n288OK:bitSeg 200 allFYJActual 1 1 2562 288=af1r1q200a2562n288:=joinAP 200 allFYJActual 1 1 2562 96 192 af1r1q200a2562n96 af1r1q200a2658n192 af1r1q200a2562n96OK af1r1q200a2658n192OK
+def af1r1q200a2274n576:Nat:=af1r1q200a2274n288+(af1r1q200a2562n288<<<57600)
+theorem af1r1q200a2274n576OK:bitSeg 200 allFYJActual 1 1 2274 576=af1r1q200a2274n576:=joinAP 200 allFYJActual 1 1 2274 288 288 af1r1q200a2274n288 af1r1q200a2562n288 af1r1q200a2274n288OK af1r1q200a2562n288OK
+def af1r1q200a1794n1056:Nat:=af1r1q200a1794n480+(af1r1q200a2274n576<<<96000)
+theorem af1r1q200a1794n1056OK:bitSeg 200 allFYJActual 1 1 1794 1056=af1r1q200a1794n1056:=joinAP 200 allFYJActual 1 1 1794 480 576 af1r1q200a1794n480 af1r1q200a2274n576 af1r1q200a1794n480OK af1r1q200a2274n576OK
+def af1r1q200a834n2016:Nat:=af1r1q200a834n960+(af1r1q200a1794n1056<<<192000)
+theorem af1r1q200a834n2016OK:bitSeg 200 allFYJActual 1 1 834 2016=af1r1q200a834n2016:=joinAP 200 allFYJActual 1 1 834 960 1056 af1r1q200a834n960 af1r1q200a1794n1056 af1r1q200a834n960OK af1r1q200a1794n1056OK
+def af1r1q200a2850n192:Nat:=af1r1q200a2850n96+(af1r1q200a2946n96<<<19200)
+theorem af1r1q200a2850n192OK:bitSeg 200 allFYJActual 1 1 2850 192=af1r1q200a2850n192:=joinAP 200 allFYJActual 1 1 2850 96 96 af1r1q200a2850n96 af1r1q200a2946n96 af1r1q200a2850n96OK af1r1q200a2946n96OK
+def af1r1q200a3138n192:Nat:=af1r1q200a3138n96+(af1r1q200a3234n96<<<19200)
+theorem af1r1q200a3138n192OK:bitSeg 200 allFYJActual 1 1 3138 192=af1r1q200a3138n192:=joinAP 200 allFYJActual 1 1 3138 96 96 af1r1q200a3138n96 af1r1q200a3234n96 af1r1q200a3138n96OK af1r1q200a3234n96OK
+def af1r1q200a3042n288:Nat:=af1r1q200a3042n96+(af1r1q200a3138n192<<<19200)
+theorem af1r1q200a3042n288OK:bitSeg 200 allFYJActual 1 1 3042 288=af1r1q200a3042n288:=joinAP 200 allFYJActual 1 1 3042 96 192 af1r1q200a3042n96 af1r1q200a3138n192 af1r1q200a3042n96OK af1r1q200a3138n192OK
+def af1r1q200a2850n480:Nat:=af1r1q200a2850n192+(af1r1q200a3042n288<<<38400)
+theorem af1r1q200a2850n480OK:bitSeg 200 allFYJActual 1 1 2850 480=af1r1q200a2850n480:=joinAP 200 allFYJActual 1 1 2850 192 288 af1r1q200a2850n192 af1r1q200a3042n288 af1r1q200a2850n192OK af1r1q200a3042n288OK
+def af1r1q200a3426n192:Nat:=af1r1q200a3426n96+(af1r1q200a3522n96<<<19200)
+theorem af1r1q200a3426n192OK:bitSeg 200 allFYJActual 1 1 3426 192=af1r1q200a3426n192:=joinAP 200 allFYJActual 1 1 3426 96 96 af1r1q200a3426n96 af1r1q200a3522n96 af1r1q200a3426n96OK af1r1q200a3522n96OK
+def af1r1q200a3330n288:Nat:=af1r1q200a3330n96+(af1r1q200a3426n192<<<19200)
+theorem af1r1q200a3330n288OK:bitSeg 200 allFYJActual 1 1 3330 288=af1r1q200a3330n288:=joinAP 200 allFYJActual 1 1 3330 96 192 af1r1q200a3330n96 af1r1q200a3426n192 af1r1q200a3330n96OK af1r1q200a3426n192OK
+def af1r1q200a3714n192:Nat:=af1r1q200a3714n96+(af1r1q200a3810n96<<<19200)
+theorem af1r1q200a3714n192OK:bitSeg 200 allFYJActual 1 1 3714 192=af1r1q200a3714n192:=joinAP 200 allFYJActual 1 1 3714 96 96 af1r1q200a3714n96 af1r1q200a3810n96 af1r1q200a3714n96OK af1r1q200a3810n96OK
+def af1r1q200a3618n288:Nat:=af1r1q200a3618n96+(af1r1q200a3714n192<<<19200)
+theorem af1r1q200a3618n288OK:bitSeg 200 allFYJActual 1 1 3618 288=af1r1q200a3618n288:=joinAP 200 allFYJActual 1 1 3618 96 192 af1r1q200a3618n96 af1r1q200a3714n192 af1r1q200a3618n96OK af1r1q200a3714n192OK
+def af1r1q200a3330n576:Nat:=af1r1q200a3330n288+(af1r1q200a3618n288<<<57600)
+theorem af1r1q200a3330n576OK:bitSeg 200 allFYJActual 1 1 3330 576=af1r1q200a3330n576:=joinAP 200 allFYJActual 1 1 3330 288 288 af1r1q200a3330n288 af1r1q200a3618n288 af1r1q200a3330n288OK af1r1q200a3618n288OK
+def af1r1q200a2850n1056:Nat:=af1r1q200a2850n480+(af1r1q200a3330n576<<<96000)
+theorem af1r1q200a2850n1056OK:bitSeg 200 allFYJActual 1 1 2850 1056=af1r1q200a2850n1056:=joinAP 200 allFYJActual 1 1 2850 480 576 af1r1q200a2850n480 af1r1q200a3330n576 af1r1q200a2850n480OK af1r1q200a3330n576OK
+def af1r1q200a3906n192:Nat:=af1r1q200a3906n96+(af1r1q200a4002n96<<<19200)
+theorem af1r1q200a3906n192OK:bitSeg 200 allFYJActual 1 1 3906 192=af1r1q200a3906n192:=joinAP 200 allFYJActual 1 1 3906 96 96 af1r1q200a3906n96 af1r1q200a4002n96 af1r1q200a3906n96OK af1r1q200a4002n96OK
+def af1r1q200a4194n192:Nat:=af1r1q200a4194n96+(af1r1q200a4290n96<<<19200)
+theorem af1r1q200a4194n192OK:bitSeg 200 allFYJActual 1 1 4194 192=af1r1q200a4194n192:=joinAP 200 allFYJActual 1 1 4194 96 96 af1r1q200a4194n96 af1r1q200a4290n96 af1r1q200a4194n96OK af1r1q200a4290n96OK
+def af1r1q200a4098n288:Nat:=af1r1q200a4098n96+(af1r1q200a4194n192<<<19200)
+theorem af1r1q200a4098n288OK:bitSeg 200 allFYJActual 1 1 4098 288=af1r1q200a4098n288:=joinAP 200 allFYJActual 1 1 4098 96 192 af1r1q200a4098n96 af1r1q200a4194n192 af1r1q200a4098n96OK af1r1q200a4194n192OK
+def af1r1q200a3906n480:Nat:=af1r1q200a3906n192+(af1r1q200a4098n288<<<38400)
+theorem af1r1q200a3906n480OK:bitSeg 200 allFYJActual 1 1 3906 480=af1r1q200a3906n480:=joinAP 200 allFYJActual 1 1 3906 192 288 af1r1q200a3906n192 af1r1q200a4098n288 af1r1q200a3906n192OK af1r1q200a4098n288OK
+def af1r1q200a4482n192:Nat:=af1r1q200a4482n96+(af1r1q200a4578n96<<<19200)
+theorem af1r1q200a4482n192OK:bitSeg 200 allFYJActual 1 1 4482 192=af1r1q200a4482n192:=joinAP 200 allFYJActual 1 1 4482 96 96 af1r1q200a4482n96 af1r1q200a4578n96 af1r1q200a4482n96OK af1r1q200a4578n96OK
+def af1r1q200a4386n288:Nat:=af1r1q200a4386n96+(af1r1q200a4482n192<<<19200)
+theorem af1r1q200a4386n288OK:bitSeg 200 allFYJActual 1 1 4386 288=af1r1q200a4386n288:=joinAP 200 allFYJActual 1 1 4386 96 192 af1r1q200a4386n96 af1r1q200a4482n192 af1r1q200a4386n96OK af1r1q200a4482n192OK
+def af1r1q200a4770n164:Nat:=af1r1q200a4770n96+(af1r1q200a4866n68<<<19200)
+theorem af1r1q200a4770n164OK:bitSeg 200 allFYJActual 1 1 4770 164=af1r1q200a4770n164:=joinAP 200 allFYJActual 1 1 4770 96 68 af1r1q200a4770n96 af1r1q200a4866n68 af1r1q200a4770n96OK af1r1q200a4866n68OK
+def af1r1q200a4674n260:Nat:=af1r1q200a4674n96+(af1r1q200a4770n164<<<19200)
+theorem af1r1q200a4674n260OK:bitSeg 200 allFYJActual 1 1 4674 260=af1r1q200a4674n260:=joinAP 200 allFYJActual 1 1 4674 96 164 af1r1q200a4674n96 af1r1q200a4770n164 af1r1q200a4674n96OK af1r1q200a4770n164OK
+def af1r1q200a4386n548:Nat:=af1r1q200a4386n288+(af1r1q200a4674n260<<<57600)
+theorem af1r1q200a4386n548OK:bitSeg 200 allFYJActual 1 1 4386 548=af1r1q200a4386n548:=joinAP 200 allFYJActual 1 1 4386 288 260 af1r1q200a4386n288 af1r1q200a4674n260 af1r1q200a4386n288OK af1r1q200a4674n260OK
+def af1r1q200a3906n1028:Nat:=af1r1q200a3906n480+(af1r1q200a4386n548<<<96000)
+theorem af1r1q200a3906n1028OK:bitSeg 200 allFYJActual 1 1 3906 1028=af1r1q200a3906n1028:=joinAP 200 allFYJActual 1 1 3906 480 548 af1r1q200a3906n480 af1r1q200a4386n548 af1r1q200a3906n480OK af1r1q200a4386n548OK
+def af1r1q200a2850n2084:Nat:=af1r1q200a2850n1056+(af1r1q200a3906n1028<<<211200)
+theorem af1r1q200a2850n2084OK:bitSeg 200 allFYJActual 1 1 2850 2084=af1r1q200a2850n2084:=joinAP 200 allFYJActual 1 1 2850 1056 1028 af1r1q200a2850n1056 af1r1q200a3906n1028 af1r1q200a2850n1056OK af1r1q200a3906n1028OK
+def af1r1q200a834n4100:Nat:=af1r1q200a834n2016+(af1r1q200a2850n2084<<<403200)
+theorem af1r1q200a834n4100OK:bitSeg 200 allFYJActual 1 1 834 4100=af1r1q200a834n4100:=joinAP 200 allFYJActual 1 1 834 2016 2084 af1r1q200a834n2016 af1r1q200a2850n2084 af1r1q200a834n2016OK af1r1q200a2850n2084OK
+theorem ax1pka1:pka allFYJActual 1 1=packedExt 1 1 af1r1q200a834n4100:=extendPack _ _ _ _ af1r1q200a834n4100OK
+def af1r2q200a834n192:Nat:=af1r2q200a834n96+(af1r2q200a930n96<<<19200)
+theorem af1r2q200a834n192OK:bitSeg 200 allFYJActual 1 2 834 192=af1r2q200a834n192:=joinAP 200 allFYJActual 1 2 834 96 96 af1r2q200a834n96 af1r2q200a930n96 af1r2q200a834n96OK af1r2q200a930n96OK
+def af1r2q200a1122n192:Nat:=af1r2q200a1122n96+(af1r2q200a1218n96<<<19200)
+theorem af1r2q200a1122n192OK:bitSeg 200 allFYJActual 1 2 1122 192=af1r2q200a1122n192:=joinAP 200 allFYJActual 1 2 1122 96 96 af1r2q200a1122n96 af1r2q200a1218n96 af1r2q200a1122n96OK af1r2q200a1218n96OK
+def af1r2q200a1026n288:Nat:=af1r2q200a1026n96+(af1r2q200a1122n192<<<19200)
+theorem af1r2q200a1026n288OK:bitSeg 200 allFYJActual 1 2 1026 288=af1r2q200a1026n288:=joinAP 200 allFYJActual 1 2 1026 96 192 af1r2q200a1026n96 af1r2q200a1122n192 af1r2q200a1026n96OK af1r2q200a1122n192OK
+def af1r2q200a834n480:Nat:=af1r2q200a834n192+(af1r2q200a1026n288<<<38400)
+theorem af1r2q200a834n480OK:bitSeg 200 allFYJActual 1 2 834 480=af1r2q200a834n480:=joinAP 200 allFYJActual 1 2 834 192 288 af1r2q200a834n192 af1r2q200a1026n288 af1r2q200a834n192OK af1r2q200a1026n288OK
+def af1r2q200a1314n192:Nat:=af1r2q200a1314n96+(af1r2q200a1410n96<<<19200)
+theorem af1r2q200a1314n192OK:bitSeg 200 allFYJActual 1 2 1314 192=af1r2q200a1314n192:=joinAP 200 allFYJActual 1 2 1314 96 96 af1r2q200a1314n96 af1r2q200a1410n96 af1r2q200a1314n96OK af1r2q200a1410n96OK
+def af1r2q200a1602n192:Nat:=af1r2q200a1602n96+(af1r2q200a1698n96<<<19200)
+theorem af1r2q200a1602n192OK:bitSeg 200 allFYJActual 1 2 1602 192=af1r2q200a1602n192:=joinAP 200 allFYJActual 1 2 1602 96 96 af1r2q200a1602n96 af1r2q200a1698n96 af1r2q200a1602n96OK af1r2q200a1698n96OK
+def af1r2q200a1506n288:Nat:=af1r2q200a1506n96+(af1r2q200a1602n192<<<19200)
+theorem af1r2q200a1506n288OK:bitSeg 200 allFYJActual 1 2 1506 288=af1r2q200a1506n288:=joinAP 200 allFYJActual 1 2 1506 96 192 af1r2q200a1506n96 af1r2q200a1602n192 af1r2q200a1506n96OK af1r2q200a1602n192OK
+def af1r2q200a1314n480:Nat:=af1r2q200a1314n192+(af1r2q200a1506n288<<<38400)
+theorem af1r2q200a1314n480OK:bitSeg 200 allFYJActual 1 2 1314 480=af1r2q200a1314n480:=joinAP 200 allFYJActual 1 2 1314 192 288 af1r2q200a1314n192 af1r2q200a1506n288 af1r2q200a1314n192OK af1r2q200a1506n288OK
+def af1r2q200a834n960:Nat:=af1r2q200a834n480+(af1r2q200a1314n480<<<96000)
+theorem af1r2q200a834n960OK:bitSeg 200 allFYJActual 1 2 834 960=af1r2q200a834n960:=joinAP 200 allFYJActual 1 2 834 480 480 af1r2q200a834n480 af1r2q200a1314n480 af1r2q200a834n480OK af1r2q200a1314n480OK
+def af1r2q200a1794n192:Nat:=af1r2q200a1794n96+(af1r2q200a1890n96<<<19200)
+theorem af1r2q200a1794n192OK:bitSeg 200 allFYJActual 1 2 1794 192=af1r2q200a1794n192:=joinAP 200 allFYJActual 1 2 1794 96 96 af1r2q200a1794n96 af1r2q200a1890n96 af1r2q200a1794n96OK af1r2q200a1890n96OK
+def af1r2q200a2082n192:Nat:=af1r2q200a2082n96+(af1r2q200a2178n96<<<19200)
+theorem af1r2q200a2082n192OK:bitSeg 200 allFYJActual 1 2 2082 192=af1r2q200a2082n192:=joinAP 200 allFYJActual 1 2 2082 96 96 af1r2q200a2082n96 af1r2q200a2178n96 af1r2q200a2082n96OK af1r2q200a2178n96OK
+def af1r2q200a1986n288:Nat:=af1r2q200a1986n96+(af1r2q200a2082n192<<<19200)
+theorem af1r2q200a1986n288OK:bitSeg 200 allFYJActual 1 2 1986 288=af1r2q200a1986n288:=joinAP 200 allFYJActual 1 2 1986 96 192 af1r2q200a1986n96 af1r2q200a2082n192 af1r2q200a1986n96OK af1r2q200a2082n192OK
+def af1r2q200a1794n480:Nat:=af1r2q200a1794n192+(af1r2q200a1986n288<<<38400)
+theorem af1r2q200a1794n480OK:bitSeg 200 allFYJActual 1 2 1794 480=af1r2q200a1794n480:=joinAP 200 allFYJActual 1 2 1794 192 288 af1r2q200a1794n192 af1r2q200a1986n288 af1r2q200a1794n192OK af1r2q200a1986n288OK
+def af1r2q200a2370n192:Nat:=af1r2q200a2370n96+(af1r2q200a2466n96<<<19200)
+theorem af1r2q200a2370n192OK:bitSeg 200 allFYJActual 1 2 2370 192=af1r2q200a2370n192:=joinAP 200 allFYJActual 1 2 2370 96 96 af1r2q200a2370n96 af1r2q200a2466n96 af1r2q200a2370n96OK af1r2q200a2466n96OK
+def af1r2q200a2274n288:Nat:=af1r2q200a2274n96+(af1r2q200a2370n192<<<19200)
+theorem af1r2q200a2274n288OK:bitSeg 200 allFYJActual 1 2 2274 288=af1r2q200a2274n288:=joinAP 200 allFYJActual 1 2 2274 96 192 af1r2q200a2274n96 af1r2q200a2370n192 af1r2q200a2274n96OK af1r2q200a2370n192OK
+def af1r2q200a2658n192:Nat:=af1r2q200a2658n96+(af1r2q200a2754n96<<<19200)
+theorem af1r2q200a2658n192OK:bitSeg 200 allFYJActual 1 2 2658 192=af1r2q200a2658n192:=joinAP 200 allFYJActual 1 2 2658 96 96 af1r2q200a2658n96 af1r2q200a2754n96 af1r2q200a2658n96OK af1r2q200a2754n96OK
+def af1r2q200a2562n288:Nat:=af1r2q200a2562n96+(af1r2q200a2658n192<<<19200)
+theorem af1r2q200a2562n288OK:bitSeg 200 allFYJActual 1 2 2562 288=af1r2q200a2562n288:=joinAP 200 allFYJActual 1 2 2562 96 192 af1r2q200a2562n96 af1r2q200a2658n192 af1r2q200a2562n96OK af1r2q200a2658n192OK
+def af1r2q200a2274n576:Nat:=af1r2q200a2274n288+(af1r2q200a2562n288<<<57600)
+theorem af1r2q200a2274n576OK:bitSeg 200 allFYJActual 1 2 2274 576=af1r2q200a2274n576:=joinAP 200 allFYJActual 1 2 2274 288 288 af1r2q200a2274n288 af1r2q200a2562n288 af1r2q200a2274n288OK af1r2q200a2562n288OK
+def af1r2q200a1794n1056:Nat:=af1r2q200a1794n480+(af1r2q200a2274n576<<<96000)
+theorem af1r2q200a1794n1056OK:bitSeg 200 allFYJActual 1 2 1794 1056=af1r2q200a1794n1056:=joinAP 200 allFYJActual 1 2 1794 480 576 af1r2q200a1794n480 af1r2q200a2274n576 af1r2q200a1794n480OK af1r2q200a2274n576OK
+def af1r2q200a834n2016:Nat:=af1r2q200a834n960+(af1r2q200a1794n1056<<<192000)
+theorem af1r2q200a834n2016OK:bitSeg 200 allFYJActual 1 2 834 2016=af1r2q200a834n2016:=joinAP 200 allFYJActual 1 2 834 960 1056 af1r2q200a834n960 af1r2q200a1794n1056 af1r2q200a834n960OK af1r2q200a1794n1056OK
+def af1r2q200a2850n192:Nat:=af1r2q200a2850n96+(af1r2q200a2946n96<<<19200)
+theorem af1r2q200a2850n192OK:bitSeg 200 allFYJActual 1 2 2850 192=af1r2q200a2850n192:=joinAP 200 allFYJActual 1 2 2850 96 96 af1r2q200a2850n96 af1r2q200a2946n96 af1r2q200a2850n96OK af1r2q200a2946n96OK
+def af1r2q200a3138n192:Nat:=af1r2q200a3138n96+(af1r2q200a3234n96<<<19200)
+theorem af1r2q200a3138n192OK:bitSeg 200 allFYJActual 1 2 3138 192=af1r2q200a3138n192:=joinAP 200 allFYJActual 1 2 3138 96 96 af1r2q200a3138n96 af1r2q200a3234n96 af1r2q200a3138n96OK af1r2q200a3234n96OK
+def af1r2q200a3042n288:Nat:=af1r2q200a3042n96+(af1r2q200a3138n192<<<19200)
+theorem af1r2q200a3042n288OK:bitSeg 200 allFYJActual 1 2 3042 288=af1r2q200a3042n288:=joinAP 200 allFYJActual 1 2 3042 96 192 af1r2q200a3042n96 af1r2q200a3138n192 af1r2q200a3042n96OK af1r2q200a3138n192OK
+def af1r2q200a2850n480:Nat:=af1r2q200a2850n192+(af1r2q200a3042n288<<<38400)
+theorem af1r2q200a2850n480OK:bitSeg 200 allFYJActual 1 2 2850 480=af1r2q200a2850n480:=joinAP 200 allFYJActual 1 2 2850 192 288 af1r2q200a2850n192 af1r2q200a3042n288 af1r2q200a2850n192OK af1r2q200a3042n288OK
+def af1r2q200a3426n192:Nat:=af1r2q200a3426n96+(af1r2q200a3522n96<<<19200)
+theorem af1r2q200a3426n192OK:bitSeg 200 allFYJActual 1 2 3426 192=af1r2q200a3426n192:=joinAP 200 allFYJActual 1 2 3426 96 96 af1r2q200a3426n96 af1r2q200a3522n96 af1r2q200a3426n96OK af1r2q200a3522n96OK
+def af1r2q200a3330n288:Nat:=af1r2q200a3330n96+(af1r2q200a3426n192<<<19200)
+theorem af1r2q200a3330n288OK:bitSeg 200 allFYJActual 1 2 3330 288=af1r2q200a3330n288:=joinAP 200 allFYJActual 1 2 3330 96 192 af1r2q200a3330n96 af1r2q200a3426n192 af1r2q200a3330n96OK af1r2q200a3426n192OK
+def af1r2q200a3714n192:Nat:=af1r2q200a3714n96+(af1r2q200a3810n96<<<19200)
+theorem af1r2q200a3714n192OK:bitSeg 200 allFYJActual 1 2 3714 192=af1r2q200a3714n192:=joinAP 200 allFYJActual 1 2 3714 96 96 af1r2q200a3714n96 af1r2q200a3810n96 af1r2q200a3714n96OK af1r2q200a3810n96OK
+def af1r2q200a3618n288:Nat:=af1r2q200a3618n96+(af1r2q200a3714n192<<<19200)
+theorem af1r2q200a3618n288OK:bitSeg 200 allFYJActual 1 2 3618 288=af1r2q200a3618n288:=joinAP 200 allFYJActual 1 2 3618 96 192 af1r2q200a3618n96 af1r2q200a3714n192 af1r2q200a3618n96OK af1r2q200a3714n192OK
+def af1r2q200a3330n576:Nat:=af1r2q200a3330n288+(af1r2q200a3618n288<<<57600)
+theorem af1r2q200a3330n576OK:bitSeg 200 allFYJActual 1 2 3330 576=af1r2q200a3330n576:=joinAP 200 allFYJActual 1 2 3330 288 288 af1r2q200a3330n288 af1r2q200a3618n288 af1r2q200a3330n288OK af1r2q200a3618n288OK
+def af1r2q200a2850n1056:Nat:=af1r2q200a2850n480+(af1r2q200a3330n576<<<96000)
+theorem af1r2q200a2850n1056OK:bitSeg 200 allFYJActual 1 2 2850 1056=af1r2q200a2850n1056:=joinAP 200 allFYJActual 1 2 2850 480 576 af1r2q200a2850n480 af1r2q200a3330n576 af1r2q200a2850n480OK af1r2q200a3330n576OK
+def af1r2q200a3906n192:Nat:=af1r2q200a3906n96+(af1r2q200a4002n96<<<19200)
+theorem af1r2q200a3906n192OK:bitSeg 200 allFYJActual 1 2 3906 192=af1r2q200a3906n192:=joinAP 200 allFYJActual 1 2 3906 96 96 af1r2q200a3906n96 af1r2q200a4002n96 af1r2q200a3906n96OK af1r2q200a4002n96OK
+def af1r2q200a4194n192:Nat:=af1r2q200a4194n96+(af1r2q200a4290n96<<<19200)
+theorem af1r2q200a4194n192OK:bitSeg 200 allFYJActual 1 2 4194 192=af1r2q200a4194n192:=joinAP 200 allFYJActual 1 2 4194 96 96 af1r2q200a4194n96 af1r2q200a4290n96 af1r2q200a4194n96OK af1r2q200a4290n96OK
+def af1r2q200a4098n288:Nat:=af1r2q200a4098n96+(af1r2q200a4194n192<<<19200)
+theorem af1r2q200a4098n288OK:bitSeg 200 allFYJActual 1 2 4098 288=af1r2q200a4098n288:=joinAP 200 allFYJActual 1 2 4098 96 192 af1r2q200a4098n96 af1r2q200a4194n192 af1r2q200a4098n96OK af1r2q200a4194n192OK
+def af1r2q200a3906n480:Nat:=af1r2q200a3906n192+(af1r2q200a4098n288<<<38400)
+theorem af1r2q200a3906n480OK:bitSeg 200 allFYJActual 1 2 3906 480=af1r2q200a3906n480:=joinAP 200 allFYJActual 1 2 3906 192 288 af1r2q200a3906n192 af1r2q200a4098n288 af1r2q200a3906n192OK af1r2q200a4098n288OK
+def af1r2q200a4482n192:Nat:=af1r2q200a4482n96+(af1r2q200a4578n96<<<19200)
+theorem af1r2q200a4482n192OK:bitSeg 200 allFYJActual 1 2 4482 192=af1r2q200a4482n192:=joinAP 200 allFYJActual 1 2 4482 96 96 af1r2q200a4482n96 af1r2q200a4578n96 af1r2q200a4482n96OK af1r2q200a4578n96OK
+def af1r2q200a4386n288:Nat:=af1r2q200a4386n96+(af1r2q200a4482n192<<<19200)
+theorem af1r2q200a4386n288OK:bitSeg 200 allFYJActual 1 2 4386 288=af1r2q200a4386n288:=joinAP 200 allFYJActual 1 2 4386 96 192 af1r2q200a4386n96 af1r2q200a4482n192 af1r2q200a4386n96OK af1r2q200a4482n192OK
+def af1r2q200a4770n164:Nat:=af1r2q200a4770n96+(af1r2q200a4866n68<<<19200)
+theorem af1r2q200a4770n164OK:bitSeg 200 allFYJActual 1 2 4770 164=af1r2q200a4770n164:=joinAP 200 allFYJActual 1 2 4770 96 68 af1r2q200a4770n96 af1r2q200a4866n68 af1r2q200a4770n96OK af1r2q200a4866n68OK
+def af1r2q200a4674n260:Nat:=af1r2q200a4674n96+(af1r2q200a4770n164<<<19200)
+theorem af1r2q200a4674n260OK:bitSeg 200 allFYJActual 1 2 4674 260=af1r2q200a4674n260:=joinAP 200 allFYJActual 1 2 4674 96 164 af1r2q200a4674n96 af1r2q200a4770n164 af1r2q200a4674n96OK af1r2q200a4770n164OK
+def af1r2q200a4386n548:Nat:=af1r2q200a4386n288+(af1r2q200a4674n260<<<57600)
+theorem af1r2q200a4386n548OK:bitSeg 200 allFYJActual 1 2 4386 548=af1r2q200a4386n548:=joinAP 200 allFYJActual 1 2 4386 288 260 af1r2q200a4386n288 af1r2q200a4674n260 af1r2q200a4386n288OK af1r2q200a4674n260OK
+def af1r2q200a3906n1028:Nat:=af1r2q200a3906n480+(af1r2q200a4386n548<<<96000)
+theorem af1r2q200a3906n1028OK:bitSeg 200 allFYJActual 1 2 3906 1028=af1r2q200a3906n1028:=joinAP 200 allFYJActual 1 2 3906 480 548 af1r2q200a3906n480 af1r2q200a4386n548 af1r2q200a3906n480OK af1r2q200a4386n548OK
+def af1r2q200a2850n2084:Nat:=af1r2q200a2850n1056+(af1r2q200a3906n1028<<<211200)
+theorem af1r2q200a2850n2084OK:bitSeg 200 allFYJActual 1 2 2850 2084=af1r2q200a2850n2084:=joinAP 200 allFYJActual 1 2 2850 1056 1028 af1r2q200a2850n1056 af1r2q200a3906n1028 af1r2q200a2850n1056OK af1r2q200a3906n1028OK
+def af1r2q200a834n4100:Nat:=af1r2q200a834n2016+(af1r2q200a2850n2084<<<403200)
+theorem af1r2q200a834n4100OK:bitSeg 200 allFYJActual 1 2 834 4100=af1r2q200a834n4100:=joinAP 200 allFYJActual 1 2 834 2016 2084 af1r2q200a834n2016 af1r2q200a2850n2084 af1r2q200a834n2016OK af1r2q200a2850n2084OK
+theorem ax1pka2:pka allFYJActual 1 2=packedExt 1 2 af1r2q200a834n4100:=extendPack _ _ _ _ af1r2q200a834n4100OK
+def af1r3q200a834n192:Nat:=af1r3q200a834n96+(af1r3q200a930n96<<<19200)
+theorem af1r3q200a834n192OK:bitSeg 200 allFYJActual 1 3 834 192=af1r3q200a834n192:=joinAP 200 allFYJActual 1 3 834 96 96 af1r3q200a834n96 af1r3q200a930n96 af1r3q200a834n96OK af1r3q200a930n96OK
+def af1r3q200a1122n192:Nat:=af1r3q200a1122n96+(af1r3q200a1218n96<<<19200)
+theorem af1r3q200a1122n192OK:bitSeg 200 allFYJActual 1 3 1122 192=af1r3q200a1122n192:=joinAP 200 allFYJActual 1 3 1122 96 96 af1r3q200a1122n96 af1r3q200a1218n96 af1r3q200a1122n96OK af1r3q200a1218n96OK
+def af1r3q200a1026n288:Nat:=af1r3q200a1026n96+(af1r3q200a1122n192<<<19200)
+theorem af1r3q200a1026n288OK:bitSeg 200 allFYJActual 1 3 1026 288=af1r3q200a1026n288:=joinAP 200 allFYJActual 1 3 1026 96 192 af1r3q200a1026n96 af1r3q200a1122n192 af1r3q200a1026n96OK af1r3q200a1122n192OK
+def af1r3q200a834n480:Nat:=af1r3q200a834n192+(af1r3q200a1026n288<<<38400)
+theorem af1r3q200a834n480OK:bitSeg 200 allFYJActual 1 3 834 480=af1r3q200a834n480:=joinAP 200 allFYJActual 1 3 834 192 288 af1r3q200a834n192 af1r3q200a1026n288 af1r3q200a834n192OK af1r3q200a1026n288OK
+def af1r3q200a1314n192:Nat:=af1r3q200a1314n96+(af1r3q200a1410n96<<<19200)
+theorem af1r3q200a1314n192OK:bitSeg 200 allFYJActual 1 3 1314 192=af1r3q200a1314n192:=joinAP 200 allFYJActual 1 3 1314 96 96 af1r3q200a1314n96 af1r3q200a1410n96 af1r3q200a1314n96OK af1r3q200a1410n96OK
+def af1r3q200a1602n192:Nat:=af1r3q200a1602n96+(af1r3q200a1698n96<<<19200)
+theorem af1r3q200a1602n192OK:bitSeg 200 allFYJActual 1 3 1602 192=af1r3q200a1602n192:=joinAP 200 allFYJActual 1 3 1602 96 96 af1r3q200a1602n96 af1r3q200a1698n96 af1r3q200a1602n96OK af1r3q200a1698n96OK
+def af1r3q200a1506n288:Nat:=af1r3q200a1506n96+(af1r3q200a1602n192<<<19200)
+theorem af1r3q200a1506n288OK:bitSeg 200 allFYJActual 1 3 1506 288=af1r3q200a1506n288:=joinAP 200 allFYJActual 1 3 1506 96 192 af1r3q200a1506n96 af1r3q200a1602n192 af1r3q200a1506n96OK af1r3q200a1602n192OK
+def af1r3q200a1314n480:Nat:=af1r3q200a1314n192+(af1r3q200a1506n288<<<38400)
+theorem af1r3q200a1314n480OK:bitSeg 200 allFYJActual 1 3 1314 480=af1r3q200a1314n480:=joinAP 200 allFYJActual 1 3 1314 192 288 af1r3q200a1314n192 af1r3q200a1506n288 af1r3q200a1314n192OK af1r3q200a1506n288OK
+def af1r3q200a834n960:Nat:=af1r3q200a834n480+(af1r3q200a1314n480<<<96000)
+theorem af1r3q200a834n960OK:bitSeg 200 allFYJActual 1 3 834 960=af1r3q200a834n960:=joinAP 200 allFYJActual 1 3 834 480 480 af1r3q200a834n480 af1r3q200a1314n480 af1r3q200a834n480OK af1r3q200a1314n480OK
+def af1r3q200a1794n192:Nat:=af1r3q200a1794n96+(af1r3q200a1890n96<<<19200)
+theorem af1r3q200a1794n192OK:bitSeg 200 allFYJActual 1 3 1794 192=af1r3q200a1794n192:=joinAP 200 allFYJActual 1 3 1794 96 96 af1r3q200a1794n96 af1r3q200a1890n96 af1r3q200a1794n96OK af1r3q200a1890n96OK
+def af1r3q200a2082n192:Nat:=af1r3q200a2082n96+(af1r3q200a2178n96<<<19200)
+theorem af1r3q200a2082n192OK:bitSeg 200 allFYJActual 1 3 2082 192=af1r3q200a2082n192:=joinAP 200 allFYJActual 1 3 2082 96 96 af1r3q200a2082n96 af1r3q200a2178n96 af1r3q200a2082n96OK af1r3q200a2178n96OK
+def af1r3q200a1986n288:Nat:=af1r3q200a1986n96+(af1r3q200a2082n192<<<19200)
+theorem af1r3q200a1986n288OK:bitSeg 200 allFYJActual 1 3 1986 288=af1r3q200a1986n288:=joinAP 200 allFYJActual 1 3 1986 96 192 af1r3q200a1986n96 af1r3q200a2082n192 af1r3q200a1986n96OK af1r3q200a2082n192OK
+def af1r3q200a1794n480:Nat:=af1r3q200a1794n192+(af1r3q200a1986n288<<<38400)
+theorem af1r3q200a1794n480OK:bitSeg 200 allFYJActual 1 3 1794 480=af1r3q200a1794n480:=joinAP 200 allFYJActual 1 3 1794 192 288 af1r3q200a1794n192 af1r3q200a1986n288 af1r3q200a1794n192OK af1r3q200a1986n288OK
+def af1r3q200a2370n192:Nat:=af1r3q200a2370n96+(af1r3q200a2466n96<<<19200)
+theorem af1r3q200a2370n192OK:bitSeg 200 allFYJActual 1 3 2370 192=af1r3q200a2370n192:=joinAP 200 allFYJActual 1 3 2370 96 96 af1r3q200a2370n96 af1r3q200a2466n96 af1r3q200a2370n96OK af1r3q200a2466n96OK
+def af1r3q200a2274n288:Nat:=af1r3q200a2274n96+(af1r3q200a2370n192<<<19200)
+theorem af1r3q200a2274n288OK:bitSeg 200 allFYJActual 1 3 2274 288=af1r3q200a2274n288:=joinAP 200 allFYJActual 1 3 2274 96 192 af1r3q200a2274n96 af1r3q200a2370n192 af1r3q200a2274n96OK af1r3q200a2370n192OK
+def af1r3q200a2658n192:Nat:=af1r3q200a2658n96+(af1r3q200a2754n96<<<19200)
+theorem af1r3q200a2658n192OK:bitSeg 200 allFYJActual 1 3 2658 192=af1r3q200a2658n192:=joinAP 200 allFYJActual 1 3 2658 96 96 af1r3q200a2658n96 af1r3q200a2754n96 af1r3q200a2658n96OK af1r3q200a2754n96OK
+def af1r3q200a2562n288:Nat:=af1r3q200a2562n96+(af1r3q200a2658n192<<<19200)
+theorem af1r3q200a2562n288OK:bitSeg 200 allFYJActual 1 3 2562 288=af1r3q200a2562n288:=joinAP 200 allFYJActual 1 3 2562 96 192 af1r3q200a2562n96 af1r3q200a2658n192 af1r3q200a2562n96OK af1r3q200a2658n192OK
+def af1r3q200a2274n576:Nat:=af1r3q200a2274n288+(af1r3q200a2562n288<<<57600)
+theorem af1r3q200a2274n576OK:bitSeg 200 allFYJActual 1 3 2274 576=af1r3q200a2274n576:=joinAP 200 allFYJActual 1 3 2274 288 288 af1r3q200a2274n288 af1r3q200a2562n288 af1r3q200a2274n288OK af1r3q200a2562n288OK
+def af1r3q200a1794n1056:Nat:=af1r3q200a1794n480+(af1r3q200a2274n576<<<96000)
+theorem af1r3q200a1794n1056OK:bitSeg 200 allFYJActual 1 3 1794 1056=af1r3q200a1794n1056:=joinAP 200 allFYJActual 1 3 1794 480 576 af1r3q200a1794n480 af1r3q200a2274n576 af1r3q200a1794n480OK af1r3q200a2274n576OK
+def af1r3q200a834n2016:Nat:=af1r3q200a834n960+(af1r3q200a1794n1056<<<192000)
+theorem af1r3q200a834n2016OK:bitSeg 200 allFYJActual 1 3 834 2016=af1r3q200a834n2016:=joinAP 200 allFYJActual 1 3 834 960 1056 af1r3q200a834n960 af1r3q200a1794n1056 af1r3q200a834n960OK af1r3q200a1794n1056OK
+def af1r3q200a2850n192:Nat:=af1r3q200a2850n96+(af1r3q200a2946n96<<<19200)
+theorem af1r3q200a2850n192OK:bitSeg 200 allFYJActual 1 3 2850 192=af1r3q200a2850n192:=joinAP 200 allFYJActual 1 3 2850 96 96 af1r3q200a2850n96 af1r3q200a2946n96 af1r3q200a2850n96OK af1r3q200a2946n96OK
+def af1r3q200a3138n192:Nat:=af1r3q200a3138n96+(af1r3q200a3234n96<<<19200)
+theorem af1r3q200a3138n192OK:bitSeg 200 allFYJActual 1 3 3138 192=af1r3q200a3138n192:=joinAP 200 allFYJActual 1 3 3138 96 96 af1r3q200a3138n96 af1r3q200a3234n96 af1r3q200a3138n96OK af1r3q200a3234n96OK
+def af1r3q200a3042n288:Nat:=af1r3q200a3042n96+(af1r3q200a3138n192<<<19200)
+theorem af1r3q200a3042n288OK:bitSeg 200 allFYJActual 1 3 3042 288=af1r3q200a3042n288:=joinAP 200 allFYJActual 1 3 3042 96 192 af1r3q200a3042n96 af1r3q200a3138n192 af1r3q200a3042n96OK af1r3q200a3138n192OK
+def af1r3q200a2850n480:Nat:=af1r3q200a2850n192+(af1r3q200a3042n288<<<38400)
+theorem af1r3q200a2850n480OK:bitSeg 200 allFYJActual 1 3 2850 480=af1r3q200a2850n480:=joinAP 200 allFYJActual 1 3 2850 192 288 af1r3q200a2850n192 af1r3q200a3042n288 af1r3q200a2850n192OK af1r3q200a3042n288OK
+def af1r3q200a3426n192:Nat:=af1r3q200a3426n96+(af1r3q200a3522n96<<<19200)
+theorem af1r3q200a3426n192OK:bitSeg 200 allFYJActual 1 3 3426 192=af1r3q200a3426n192:=joinAP 200 allFYJActual 1 3 3426 96 96 af1r3q200a3426n96 af1r3q200a3522n96 af1r3q200a3426n96OK af1r3q200a3522n96OK
+def af1r3q200a3330n288:Nat:=af1r3q200a3330n96+(af1r3q200a3426n192<<<19200)
+theorem af1r3q200a3330n288OK:bitSeg 200 allFYJActual 1 3 3330 288=af1r3q200a3330n288:=joinAP 200 allFYJActual 1 3 3330 96 192 af1r3q200a3330n96 af1r3q200a3426n192 af1r3q200a3330n96OK af1r3q200a3426n192OK
+def af1r3q200a3714n192:Nat:=af1r3q200a3714n96+(af1r3q200a3810n96<<<19200)
+theorem af1r3q200a3714n192OK:bitSeg 200 allFYJActual 1 3 3714 192=af1r3q200a3714n192:=joinAP 200 allFYJActual 1 3 3714 96 96 af1r3q200a3714n96 af1r3q200a3810n96 af1r3q200a3714n96OK af1r3q200a3810n96OK
+def af1r3q200a3618n288:Nat:=af1r3q200a3618n96+(af1r3q200a3714n192<<<19200)
+theorem af1r3q200a3618n288OK:bitSeg 200 allFYJActual 1 3 3618 288=af1r3q200a3618n288:=joinAP 200 allFYJActual 1 3 3618 96 192 af1r3q200a3618n96 af1r3q200a3714n192 af1r3q200a3618n96OK af1r3q200a3714n192OK
+def af1r3q200a3330n576:Nat:=af1r3q200a3330n288+(af1r3q200a3618n288<<<57600)
+theorem af1r3q200a3330n576OK:bitSeg 200 allFYJActual 1 3 3330 576=af1r3q200a3330n576:=joinAP 200 allFYJActual 1 3 3330 288 288 af1r3q200a3330n288 af1r3q200a3618n288 af1r3q200a3330n288OK af1r3q200a3618n288OK
+def af1r3q200a2850n1056:Nat:=af1r3q200a2850n480+(af1r3q200a3330n576<<<96000)
+theorem af1r3q200a2850n1056OK:bitSeg 200 allFYJActual 1 3 2850 1056=af1r3q200a2850n1056:=joinAP 200 allFYJActual 1 3 2850 480 576 af1r3q200a2850n480 af1r3q200a3330n576 af1r3q200a2850n480OK af1r3q200a3330n576OK
+def af1r3q200a3906n192:Nat:=af1r3q200a3906n96+(af1r3q200a4002n96<<<19200)
+theorem af1r3q200a3906n192OK:bitSeg 200 allFYJActual 1 3 3906 192=af1r3q200a3906n192:=joinAP 200 allFYJActual 1 3 3906 96 96 af1r3q200a3906n96 af1r3q200a4002n96 af1r3q200a3906n96OK af1r3q200a4002n96OK
+def af1r3q200a4194n192:Nat:=af1r3q200a4194n96+(af1r3q200a4290n96<<<19200)
+theorem af1r3q200a4194n192OK:bitSeg 200 allFYJActual 1 3 4194 192=af1r3q200a4194n192:=joinAP 200 allFYJActual 1 3 4194 96 96 af1r3q200a4194n96 af1r3q200a4290n96 af1r3q200a4194n96OK af1r3q200a4290n96OK
+def af1r3q200a4098n288:Nat:=af1r3q200a4098n96+(af1r3q200a4194n192<<<19200)
+theorem af1r3q200a4098n288OK:bitSeg 200 allFYJActual 1 3 4098 288=af1r3q200a4098n288:=joinAP 200 allFYJActual 1 3 4098 96 192 af1r3q200a4098n96 af1r3q200a4194n192 af1r3q200a4098n96OK af1r3q200a4194n192OK
+def af1r3q200a3906n480:Nat:=af1r3q200a3906n192+(af1r3q200a4098n288<<<38400)
+theorem af1r3q200a3906n480OK:bitSeg 200 allFYJActual 1 3 3906 480=af1r3q200a3906n480:=joinAP 200 allFYJActual 1 3 3906 192 288 af1r3q200a3906n192 af1r3q200a4098n288 af1r3q200a3906n192OK af1r3q200a4098n288OK
+def af1r3q200a4482n192:Nat:=af1r3q200a4482n96+(af1r3q200a4578n96<<<19200)
+theorem af1r3q200a4482n192OK:bitSeg 200 allFYJActual 1 3 4482 192=af1r3q200a4482n192:=joinAP 200 allFYJActual 1 3 4482 96 96 af1r3q200a4482n96 af1r3q200a4578n96 af1r3q200a4482n96OK af1r3q200a4578n96OK
+def af1r3q200a4386n288:Nat:=af1r3q200a4386n96+(af1r3q200a4482n192<<<19200)
+theorem af1r3q200a4386n288OK:bitSeg 200 allFYJActual 1 3 4386 288=af1r3q200a4386n288:=joinAP 200 allFYJActual 1 3 4386 96 192 af1r3q200a4386n96 af1r3q200a4482n192 af1r3q200a4386n96OK af1r3q200a4482n192OK
+def af1r3q200a4770n164:Nat:=af1r3q200a4770n96+(af1r3q200a4866n68<<<19200)
+theorem af1r3q200a4770n164OK:bitSeg 200 allFYJActual 1 3 4770 164=af1r3q200a4770n164:=joinAP 200 allFYJActual 1 3 4770 96 68 af1r3q200a4770n96 af1r3q200a4866n68 af1r3q200a4770n96OK af1r3q200a4866n68OK
+def af1r3q200a4674n260:Nat:=af1r3q200a4674n96+(af1r3q200a4770n164<<<19200)
+theorem af1r3q200a4674n260OK:bitSeg 200 allFYJActual 1 3 4674 260=af1r3q200a4674n260:=joinAP 200 allFYJActual 1 3 4674 96 164 af1r3q200a4674n96 af1r3q200a4770n164 af1r3q200a4674n96OK af1r3q200a4770n164OK
+def af1r3q200a4386n548:Nat:=af1r3q200a4386n288+(af1r3q200a4674n260<<<57600)
+theorem af1r3q200a4386n548OK:bitSeg 200 allFYJActual 1 3 4386 548=af1r3q200a4386n548:=joinAP 200 allFYJActual 1 3 4386 288 260 af1r3q200a4386n288 af1r3q200a4674n260 af1r3q200a4386n288OK af1r3q200a4674n260OK
+def af1r3q200a3906n1028:Nat:=af1r3q200a3906n480+(af1r3q200a4386n548<<<96000)
+theorem af1r3q200a3906n1028OK:bitSeg 200 allFYJActual 1 3 3906 1028=af1r3q200a3906n1028:=joinAP 200 allFYJActual 1 3 3906 480 548 af1r3q200a3906n480 af1r3q200a4386n548 af1r3q200a3906n480OK af1r3q200a4386n548OK
+def af1r3q200a2850n2084:Nat:=af1r3q200a2850n1056+(af1r3q200a3906n1028<<<211200)
+theorem af1r3q200a2850n2084OK:bitSeg 200 allFYJActual 1 3 2850 2084=af1r3q200a2850n2084:=joinAP 200 allFYJActual 1 3 2850 1056 1028 af1r3q200a2850n1056 af1r3q200a3906n1028 af1r3q200a2850n1056OK af1r3q200a3906n1028OK
+def af1r3q200a834n4100:Nat:=af1r3q200a834n2016+(af1r3q200a2850n2084<<<403200)
+theorem af1r3q200a834n4100OK:bitSeg 200 allFYJActual 1 3 834 4100=af1r3q200a834n4100:=joinAP 200 allFYJActual 1 3 834 2016 2084 af1r3q200a834n2016 af1r3q200a2850n2084 af1r3q200a834n2016OK af1r3q200a2850n2084OK
+theorem ax1pka3:pka allFYJActual 1 3=packedExt 1 3 af1r3q200a834n4100:=extendPack _ _ _ _ af1r3q200a834n4100OK
+end A344388.FineRun
